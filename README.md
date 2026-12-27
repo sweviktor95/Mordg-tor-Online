@@ -1,12 +1,15 @@
 # Mordgåtor online
 
-Mordgåtor som spelas tillsammans via mobilen. Alla öppnar samma länk och för anteckningar på papper.
+Mordgåtor som löses tillsammans i mobilen eller datorn. Spelarna antecknar på papper.
+
+https://sweviktor95.github.io/Mordg-tor-Online/
 
 ## Innehåll
 
-- `index.html`: hela sidan (startsida, dokumentvisning, kodlås, ledtrådar och svar)
-- `fall/sista-baten.js`: fallet Sista båten från Gråharun
+- `index.html`: hela sidan (startsida, val av version, dokument, kodlås, ledtrådar och svar)
+- `fall/lista.js`: alla fall som visas på startsidan
+- `fall/<id>.js`: ett fall per fil
 
-Sidan är helt statisk och behöver inget byggsteg. Den kan läggas direkt på GitHub Pages.
+Sidan är statisk och behöver inget byggsteg. Utskriftsversionen är inte byggd än.
 
-Kuvert B är krypterat med kodordet. Ledtrådar och lösning är bara kodade i base64, så den som letar i koden kan läsa dem.
+Låst material är krypterat med koden från spelet. Ledtrådar och lösningar är bara kodade i base64, så den som letar i koden kan läsa dem.

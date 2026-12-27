@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mordgåtor online</title>
-<meta name="claude:search" content="Mordgåtor att lösa tillsammans, en murder mystery case file game på svenska. Spelare öppnar fallakten i mobilen, läser förhör och bevis, pusslar ihop ett brev, knäcker en kod och lämnar in sitt svar. Mörkt havstema med papperslika dokument.">
+<meta name="description" content="Mordgåtor på svenska att lösa tillsammans i mobilen eller datorn. Välj ett fall, läs bevisen och avslöja mördaren.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bitter:wght@400;700;800&family=Caveat:wght@500&family=Courier+Prime:wght@400;700&family=Gelasio:wght@400;700&family=Kalam&family=Source+Sans+3:ital,wght@0,400;0,700;1,400&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0c3035;--bg2:#154249;--ink:#f3f6f1;--mut:#b4cbca;--red:#e4513b}
@@ -12,23 +12,17 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-.hero svg{display:block;width:100%;max-height:52vh}.hero .wrap{padding-bottom:20px}.hero h1{font-size:clamp(34px,10vw,52px);font-weight:800;margin:18px 0 12px}.hero p{margin:0 0 18px;max-width:60ch}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-.how{background:var(--bg2);padding:24px 0}.how ul{margin:12px 0 0;padding-left:20px}.how .wrap{padding-bottom:0}
+.top{padding:34px 0 8px}.top h1{font-size:clamp(38px,11vw,60px);font-weight:800}.top p{margin:12px 0 0;max-width:56ch;font-size:18px}
+#lib .wrap,#case .wrap{max-width:1040px}.cards{display:grid;gap:26px;margin-top:26px}@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{display:block;color:inherit;text-decoration:none;background:var(--bg2);border-radius:8px;overflow:hidden}.card svg{display:block;width:100%}.card div{padding:16px 18px 20px}.card h2{font-size:27px}.card p{margin:8px 0 12px}.card small,.facts{font-size:16px;color:var(--mut)}.card em{display:block;background:var(--red);color:#1c0a06;font-style:normal;font-weight:700;padding:8px 18px}
+.card:hover h2{text-decoration:underline}
+#case .pic svg{display:block;width:100%;border-radius:0 0 8px 8px}#case h1{font-size:clamp(34px,9vw,52px);font-weight:800;margin:22px 0 12px}#case p{max-width:62ch}
+.val{display:grid;gap:14px;margin-top:22px}@media(min-width:760px){.val{grid-template-columns:1fr 1fr}}.val>*{border-radius:8px;padding:18px;color:inherit;text-decoration:none}.val h2{font-size:24px}.val p{margin:6px 0 0}
+.val .on{background:var(--red);color:#1c0a06}.val .off{border:1px dashed #5d8587;color:var(--mut)}
+.back{display:inline-flex;align-items:center;min-height:48px;color:var(--ink);font-weight:700;text-decoration:none}
+.how{background:var(--bg2);padding:20px 0}.how ul{margin:10px 0 0;padding-left:20px}.how .wrap{padding-bottom:0}#play h1{font-size:34px;margin:4px 0 16px}
 .sec h2{font-size:23px;margin:30px 0 10px}.item{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #2c5a60;color:inherit;text-decoration:none;min-height:60px}
 .item .k{font:700 16px "Courier Prime",monospace;color:var(--mut);width:36px;flex:none}.item .face svg{width:44px!important;height:55px;border:0!important}.item b{display:block;font-size:18px;line-height:1.25}.item small{font-size:15px;color:var(--mut)}.item .r{margin-left:auto;font-size:14px;color:var(--mut);flex:none}
-</style>
-<main id="home">
-<header class="hero"><svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="400" height="230" fill="#071d22"/><circle cx="318" cy="48" r="20" fill="#e9efe2"/><g fill="#cfe0dc"><circle cx="40" cy="30" r="1.2"/><circle cx="95" cy="62" r="1"/><circle cx="150" cy="24" r="1.3"/><circle cx="215" cy="50" r="1"/><circle cx="262" cy="20" r="1.2"/><circle cx="372" cy="90" r="1.1"/><circle cx="20" cy="88" r="1"/></g><path d="M0 146H400V230H0Z" fill="#0c3035"/><path d="M0 146Q30 126 62 122T120 104Q160 96 196 118T270 146Z" fill="#04130f"/><g fill="#04130f"><path d="M74 122l8-32 8 32zM90 116l9-38 9 38zM168 110l8-30 8 30zM186 118l7-26 7 26z"/></g><path d="M112 108V86l18-13 18 13v22z" fill="#7d2a20"/><path d="M108 88l22-17 22 17z" fill="#2b0f0b"/><rect x="120" y="92" width="8" height="8" fill="#f4e3a1"/><rect x="133" y="92" width="8" height="8" fill="#0b1f22"/><path d="M214 146v-20h26v20z" fill="#7d2a20"/><path d="M210 127l17-11 17 11z" fill="#2b0f0b"/><path d="M240 142h34v3h-34zM252 142v12M268 142v12" fill="#241a12" stroke="#241a12" stroke-width="2"/><path d="M305 74L318 230 330 74Z" fill="#e9efe2" opacity=".07"/><path d="M296 158h72l-8 14h-56z" fill="#e4513b"/><path d="M312 158v-13h30l5 13z" fill="#e9efe2"/><path d="M317 148h7v6h-7zM328 148h7v6h-7z" fill="#0c3035"/><g stroke="#4c7f82" stroke-width="1.5" stroke-linecap="round"><path d="M20 172h46M100 190h60M200 176h40M280 186h100M40 210h80M190 214h110"/></g></svg>
-<div class="wrap"><h1>Sista båten från Gråharun</h1><p>Natten efter kräftskivan 2019 dog Henrik Wallmark i sitt båthus. Sex personer förhördes. Flera ljög, och fallet lades ner. Nu är det er tur.</p><div class="row"><a class="btn" href="#a1" style="text-decoration:none">Öppna fallet</a></div></div></header>
-<section class="how"><div class="wrap"><h2>Så spelar ni</h2><ul><li>2–5 personer, ungefär 1,5–2 timmar. Medelsvår, från cirka 13 år.</li><li>Alla öppnar samma länk i sin egen mobil. Ta fram papper och penna för gemensamma anteckningar.</li><li>Dela gärna upp dokumenten mellan er och berätta för varandra vad ni hittar.</li><li>Dokumenten stämmer, men alla människor talar inte sanning.</li></ul></div></section>
-<div class="wrap sec"><div id="list"></div><h2>När ni är redo</h2>
-<a class="item" href="#kuvert-b"><span class="k">B</span><span><b>Kuvert B</b><small id="bst">Låst. Öppnas med ett kodord.</small></span></a>
-<a class="item" href="#ledtradar"><span class="k">?</span><span><b>Ledtrådar</b><small>Åtta stycken, en i taget</small></span></a>
-<a class="item" href="#svar"><span class="k">!</span><span><b>Lämna in ert svar</b><small>Visar lösningen</small></span></a>
-<p style="margin-top:28px"><button class="ghost" id="reset">Börja om från början</button></p></div>
-</main>
-<style>
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #2c5a60}.bar a{color:var(--ink);text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}.bar b{margin-left:auto;text-align:right;line-height:1.2}
 #doc .wrap{padding:14px 10px 40px}.nav{display:flex;justify-content:space-between;gap:10px;padding:14px 0}.nav a{color:var(--ink);text-decoration:none;border:1px solid #5d8587;border-radius:6px;padding:11px 14px;flex:1;font-weight:700}.nav a:last-child{text-align:right}
 .panel{background:var(--bg2);border-radius:6px;padding:20px 16px}.panel h2{font-size:26px;margin-bottom:10px}.panel label{display:block;margin:14px 0 4px;font-weight:700}.panel .btn{margin-top:16px}
@@ -52,37 +46,50 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 #torn svg{width:100%;display:block;touch-action:pan-y}#torn g.p{cursor:grab;touch-action:none}#solve{margin-top:12px}
 .sheet svg[viewBox="0 0 100 125"]{align-self:flex-start}.hd span{display:none}#torn{user-select:none;-webkit-user-select:none}
 .type table{font-family:"Source Sans 3",sans-serif}.sheet td,.sheet th{overflow-wrap:break-word}#hl section{border-top:1px solid #3a686d;padding:14px 0}#hl p{margin:4px 0 0}
+.tip{background:#ffe9e2;color:#2a120c;border-radius:4px;padding:14px 15px;margin-bottom:14px}.tip p{margin:4px 0 0}.sheet small{font-size:13px;color:#555}
 </style>
-<main id="doc" hidden><div class="bar"><a href="#fall">‹ Alla dokument</a><b id="ttl"></b></div><div class="wrap"><div id="body"></div><nav class="nav" id="nav"></nav></div></main>
-<script src="fall/sista-baten.js"></script>
+<main id="lib"><div class="wrap"><header class="top"><h1>Mordgåtor online</h1><p>Välj ett fall, läs bevisen och avslöja mördaren tillsammans.</p></header><div class="cards" id="cards"></div></div></main>
+<main id="case" hidden><div class="wrap"><a class="back" href="#">‹ Alla mordgåtor</a><div class="pic" id="cpic"></div><h1 id="ctit"></h1><p id="ctxt"></p><p class="facts" id="cfac"></p>
+<div class="val"><a class="on" id="con"><h2>Spela online</h2><p>Allt material finns i mobilen eller datorn. Ni behöver bara papper och penna.</p></a><div class="off"><h2>Skriv ut</h2><p>Kommer senare. Då kan ni spela med bevisen på riktigt papper.</p></div></div></div></main>
+<main id="play" hidden><div class="wrap" style="padding-bottom:0"><a class="back" id="pback">‹ Tillbaka</a><h1 id="ptit"></h1></div>
+<section class="how"><div class="wrap"><h2>Så spelar ni</h2><ul><li>Öppna samma länk i era egna mobiler, eller samlas kring en dator.</li><li>Anteckna på papper. Rita en tidslinje och ett relationsträd som visar hur alla hänger ihop.</li><li>Dela upp dokumenten och berätta för varandra vad ni hittar.</li><li>Dokumenten stämmer, men alla människor talar inte sanning.</li></ul></div></section>
+<div class="wrap sec"><div id="list"></div><h2>När ni är redo</h2><div id="end"></div><p style="margin-top:28px"><button class="ghost" id="reset">Börja om från början</button></p></div></main>
+<main id="doc" hidden><div class="bar"><a id="dback">‹ Alla dokument</a><b id="ttl"></b></div><div class="wrap"><div id="body"></div><nav class="nav" id="nav"></nav></div></main>
+<script src="fall/lista.js"></script>
 <script>{
-const F=window.FALL,$=i=>document.getElementById(i),KEY='mordgator:gråharun';
-let st={read:[],word:''};try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+// Adresser: # = startsida, #fall-id = välj version, #fall-id/online = dokumentlista, #fall-id/dokument
+const $=i=>document.getElementById(i),L=window.LISTA;window.FALL=window.FALL||{};
+let F,id,st;
+const KEY=()=>'mordgator:'+(id==='sista-baten'?'gråharun':id);
+const load=()=>{st={read:[],word:'',h:0};try{Object.assign(st,JSON.parse(localStorage.getItem(KEY())||'{}'))}catch{}};
+const save=()=>{try{localStorage.setItem(KEY(),JSON.stringify(st))}catch{}};
 const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const secret=()=>JSON.parse(new TextDecoder().decode(bytes(F.slut)));
-const byId=Object.fromEntries(F.docs.map(d=>[d.id,d]));
-async function openB(word){
-  const w=word.toUpperCase().replace(/[^A-ZÅÄÖ]/g,'').replace(/N$/,'');
+const fetchCase=i=>window.FALL[i]?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='fall/'+i+'.js';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
+async function unlock(word){
+  let w=word.toUpperCase().replace(/[^A-ZÅÄÖ0-9]/g,'');const l=F.las;if(l.strip)w=w.replace(new RegExp(l.strip),'');
   try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(w),'PBKDF2',false,['deriveKey']);
-    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(F.kuvertB.salt),iterations:100000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
-    return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(F.kuvertB.iv)},key,bytes(F.kuvertB.data)))}catch{return null}}
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(l.salt),iterations:100000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
+    return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(l.iv)},key,bytes(l.data)))}catch{return null}}
+const item=(h,k,t,s,face,r)=>`<a class="item" href="#${id}/${h}"><span class="k">${k}</span>${face?`<span class="face">${face}</span>`:''}<span><b>${t}</b><small>${s}</small></span><span class="r">${r||''}</span></a>`;
 function list(){
-  $('list').innerHTML=F.groups.map(([n,ids])=>`<h2>${n}</h2>`+ids.map(i=>{const d=byId[i],f=+i.slice(1)-5;return `<a class="item" href="#${i}"><span class="k">${d.kod}</span>${f>=0&&f<6?`<span class="face">${F.faces[f]}</span>`:''}<span><b>${d.titel}</b><small>${d.text}</small></span><span class="r">${st.read.includes(i)?'Läst':''}</span></a>`}).join('')).join('');
-  $('bst').textContent=st.word?'Öppnat. Läs innehållet.':'Låst. Öppnas med ett kodord.'}
-async function kuvert(){
-  const h=st.word&&await openB(st.word);
-  if(location.hash!=='#kuvert-b')return;
+  $('list').innerHTML=F.groups.map(([n,ids])=>`<h2>${n}</h2>`+ids.map(i=>{const d=F.docs.find(d=>d.id===i);return item(i,d.kod,d.titel,d.text,d.face,st.read.includes(i)?'Läst':'')}).join('')).join('');
+  $('end').innerHTML=item(F.las.id,F.las.kod,F.las.titel,st.word?'Öppet':'Låst. Kräver en kod.')+item('ledtradar','?','Ledtrådar','Visas en i taget')+item('svar','!','Lämna in ert svar','Visar lösningen')}
+async function lock(){
+  const at=location.hash,l=F.las,h=st.word&&await unlock(st.word);
+  if(location.hash!==at)return;
   if(h){$('body').innerHTML=h;return}
-  $('body').innerHTML='<form class="panel" id="bf"><h2>Kuvertet är låst</h2><p>Henrik gömde något i pensionatet. Var? Svaret har tio bokstäver och går att hänga på en vägg.</p><label for="ord">Kodord</label><input id="ord" autocomplete="off" autocapitalize="characters" spellcheck="false"><button class="btn">Öppna kuvertet</button><p id="fel" role="status"></p></form>';
-  $('bf').onsubmit=async e=>{e.preventDefault();const v=$('ord').value;$('fel').textContent='Provar …';if(await openB(v)){st.word=v;save();kuvert();scrollTo(0,0)}else $('fel').textContent='Det ordet öppnar inte kuvertet. Försök igen.'}}
-function hints(){$('body').innerHTML='<div class="panel"><h2>Ledtrådar</h2><p>Åtta ledtrådar, från en första knuff till det avgörande beviset. De visas en i taget.</p><div id="hl"></div><button class="btn" id="hb">Visa ledtråd 1</button></div>';
-  const H=secret().hints,draw=()=>{$('hl').innerHTML=H.slice(0,st.h||0).map(([a,b],i)=>`<section><b>${i+1}. ${a}</b><p>${b}</p></section>`).join('');$('hb').hidden=(st.h||0)>=H.length;$('hb').textContent='Visa ledtråd '+((st.h||0)+1)};
-  $('hb').onclick=()=>{st.h=(st.h||0)+1;save();draw()};draw()}
+  $('body').innerHTML=`<form class="panel" id="bf"><h2>${l.rubrik}</h2><p>${l.text}</p><label for="ord">${l.falt}</label><input id="ord" autocomplete="off" autocapitalize="characters" spellcheck="false" ${l.siffror?'inputmode="numeric" maxlength="4"':''}><button class="btn">Lås upp</button><p id="fel" role="status"></p></form>`;
+  $('bf').onsubmit=async e=>{e.preventDefault();const v=$('ord').value;$('fel').textContent='Provar …';if(await unlock(v)){st.word=v;save();await lock();scrollTo(0,0)}else $('fel').textContent='Det var inte rätt. Försök igen.'}}
+function hints(){const H=secret().hints;
+  $('body').innerHTML='<div class="panel"><h2>Ledtrådar</h2><p>Kör ni fast? Ta en ledtråd i taget.</p><div id="hl"></div><button class="btn" id="hb"></button></div>';
+  const draw=()=>{$('hl').innerHTML=H.slice(0,st.h).map(([a,b],i)=>`<section><b>${i+1}. ${a}</b><p>${b}</p></section>`).join('');$('hb').hidden=st.h>=H.length;$('hb').textContent=`Visa ledtråd ${st.h+1} av ${H.length}`};
+  $('hb').onclick=()=>{st.h++;save();draw()};draw()}
 function answer(){
-  $('body').innerHTML='<form class="panel" id="sf"><h2>Ert svar</h2><p>Skriv först ner motiv, föremål och vad som spräcker alibit på papper. När ni lämnar in visas lösningen.</p><label for="vem">Vem dödade Henrik?</label><select id="vem" required><option value="">Välj person</option>'+F.docs.slice(4,10).map(d=>`<option>${d.titel}</option>`).join('')+'</select><label for="tid">Vilket klockslag?</label><input id="tid" type="time"><button class="btn">Lämna in och visa lösningen</button></form>';
-  $('sf').onsubmit=e=>{e.preventDefault();const s=secret(),r=$('vem').value===s.vem,t=$('tid').value.replace(':','.')===s.tid;
-    $('body').innerHTML=`<div class="panel" style="margin-bottom:14px"><h2>${r?'Rätt person!':'Fel person.'}</h2><p>${t?'Klockslaget stämmer också.':'Klockslaget var '+s.tid+'.'} Räkna ihop resten av poängen med tabellen längst ner.</p></div>`+s.html;scrollTo(0,0)}}
+  $('body').innerHTML=`<form class="panel" id="sf"><h2>Ert svar</h2><p>${F.svarText}</p>`+F.fragor.map((f,i)=>`<label for="q${i}">${f.q}</label>`+(f.tid?`<input id="q${i}" type="time" required>`:`<select id="q${i}" required><option value="">Välj</option>${f.val.map(v=>`<option>${v}</option>`).join('')}</select>`)).join('')+'<button class="btn">Lämna in och visa lösningen</button></form>';
+  $('sf').onsubmit=e=>{e.preventDefault();const s=secret(),ok=F.fragor.map((f,i)=>$('q'+i).value===s.ratt[i]),n=ok.filter(Boolean).length;
+    $('body').innerHTML=`<div class="panel" style="margin-bottom:14px"><h2>${ok[0]?(n===ok.length?'Fallet är löst!':'Ni hittade mördaren!'):'Mördaren kom undan.'}</h2><p>${n} av ${ok.length} rätt.</p>${F.fragor.map((f,i)=>`<p><b>${f.q}</b><br>${ok[i]?'Rätt':'Fel'}: ${s.ratt[i].replace(':','.')}</p>`).join('')}<p>${s.efter}</p></div>`+s.html;
+    $('nav').innerHTML='<a href="#">Välj en ny mordgåta ›</a>';scrollTo(0,0)}}
 function torn(){
   const NS='http://www.w3.org/2000/svg',order=[5,2,7,0,3,6,1,4],rot=[180,0,180,180,0,180,0,180];
   $('torn').innerHTML=`<svg viewBox="0 0 160 246"><rect x="5" y="5" width="150" height="108" fill="#eee" stroke="#777" stroke-dasharray="3 2" stroke-width=".6"/><defs>${F.pieces.map((p,i)=>`<clipPath id="k${i}"><path d="${p.d}"/></clipPath>`).join('')}</defs>${F.pieces.map((p,i)=>`<g class="p" data-i="${i}"><g transform="translate(${-p.cx} ${-p.cy})"><path d="${p.d}" fill="#f7f0dc"/><g clip-path="url(#k${i})">${F.letter}</g><path d="${p.d}" fill="none" stroke="#8a8370" stroke-width=".4"/></g></g>`).join('')}</svg>`;
@@ -96,14 +103,24 @@ function torn(){
     g.onpointermove=e=>{if(!s)return;if(Math.hypot(e.clientX-s.x,e.clientY-s.y)>6)s.m=true;if(s.m){const q=pt(e);pos[i].x=Math.max(5,Math.min(155,q.x+s.dx));pos[i].y=Math.max(5,Math.min(240,q.y+s.dy));put(i)}};
     g.onpointerup=()=>{if(!s)return;if(!s.m){pos[i].r+=90;put(i)}s=null;test(i)};g.onpointercancel=()=>{s=null}});
   $('solve').onclick=()=>gs.forEach((_,i)=>lock(i))}
-function route(){
-  const h=location.hash.slice(1),d=byId[h],x={'kuvert-b':['Kuvert B',kuvert],ledtradar:['Ledtrådar',hints],svar:['Ert svar',answer]}[h],on=!!(d||x);
-  $('home').hidden=on;$('doc').hidden=!on;$('nav').innerHTML='';
-  if(!on){list();if(h==='fall')$('list').scrollIntoView();else scrollTo(0,0);return}
-  $('ttl').textContent=d?d.kod+' '+d.titel:x[0];$('body').innerHTML='';
-  if(x)x[1]();else{$('body').innerHTML=d.html;if($('torn'))torn();if(!st.read.includes(h)){st.read.push(h);save()}
-    const n=F.docs.indexOf(d),a=F.docs[n-1],b=F.docs[n+1];$('nav').innerHTML=(a?`<a href="#${a.id}">‹ ${a.kod}</a>`:'')+(b?`<a href="#${b.id}">${b.titel} ›</a>`:'<a href="#kuvert-b">Kuvert B ›</a>')}
+const show=v=>['lib','case','play','doc'].forEach(i=>$(i).hidden=i!==v);
+async function route(){
+  const at=location.hash,[c,p]=at.slice(1).split('/'),info=L.find(x=>x.id===c);
+  $('nav').innerHTML='';
+  if(!info){document.title='Mordgåtor online';show('lib');scrollTo(0,0);return}
+  document.title=info.titel+' | Mordgåtor online';
+  if(!p){show('case');$('cpic').innerHTML=info.bild;$('ctit').textContent=info.titel;$('ctxt').textContent=info.text;$('cfac').textContent=[info.niva,info.tid,info.spelare,info.alder].join(' · ');$('con').href=`#${c}/online`;scrollTo(0,0);return}
+  try{await fetchCase(c)}catch{if(location.hash===at){show('doc');$('dback').href='#'+c;$('ttl').textContent='';$('body').innerHTML='<div class="panel"><h2>Fallet kunde inte laddas</h2><p>Kontrollera din uppkoppling och ladda om sidan.</p></div>'}return}
+  if(location.hash!==at)return;
+  id=c;F=window.FALL[c];load();
+  const d=F.docs.find(d=>d.id===p),x={[F.las.id]:[F.las.titel,lock],ledtradar:['Ledtrådar',hints],svar:['Ert svar',answer]}[p];
+  if(!d&&!x){show('play');$('pback').href='#'+c;$('ptit').textContent=info.titel;list();scrollTo(0,back);back=0;return}
+  show('doc');$('dback').href=`#${c}/online`;$('ttl').textContent=d?d.kod+' '+d.titel:x[0];$('body').innerHTML='';
+  if(x){x[1]();if(p===F.las.id)$('nav').innerHTML=`<a href="#${c}/ledtradar">Ledtrådar</a><a href="#${c}/svar">Lämna in svar ›</a>`}else{$('body').innerHTML=d.html;if($('torn'))torn();if(!st.read.includes(p)){st.read.push(p);save()}
+    const n=F.docs.indexOf(d),a=F.docs[n-1],b=F.docs[n+1]||F.las;$('nav').innerHTML=(a?`<a href="#${c}/${a.id}">‹ ${a.titel}</a>`:'')+`<a href="#${c}/${b.id}">${b.titel} ›</a>`}
   scrollTo(0,0)}
-$('reset').onclick=e=>{const b=e.target;if(b.dataset.s){st={read:[],word:''};save();delete b.dataset.s;b.textContent='Börja om från början';list();scrollTo(0,0)}else{b.dataset.s=1;b.textContent='Säker? Tryck igen för att nollställa'}};
+let back=0;$('play').addEventListener('click',e=>{if(e.target.closest('.item'))back=scrollY});
+$('cards').innerHTML=L.map(x=>`<a class="card" href="#${x.id}">${x.bild}${x.marke?`<em>${x.marke}</em>`:''}<div><h2>${x.titel}</h2><p>${x.kort}</p><small>${x.niva} · ${x.tid}<br>${x.spelare} · ${x.alder}</small></div></a>`).join('');
+$('reset').onclick=e=>{const b=e.target;if(b.dataset.s){st={read:[],word:'',h:0};save();delete b.dataset.s;b.textContent='Börja om från början';list();scrollTo(0,0)}else{b.dataset.s=1;b.textContent='Säker? Tryck igen för att nollställa'}};
 addEventListener('hashchange',route);route();
 }</script></body></html>
