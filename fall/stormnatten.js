@@ -271,9 +271,9 @@
    "text": "Den kräver ett lösenord. Mellanslag och små eller stora bokstäver spelar ingen roll.",
    "falt": "Lösenord",
    "siffror": false,
-   "salt": "oqJlJ0gtROfAsDcAwDVUmg==",
-   "iv": "gfceq7qi12zfkQBh",
-   "data": "eNFH1Tc7wr/qBIZdIco1cPnBBrx0CbyCn2K+JPYzIeceKPV22aNyDgamYLf62w/fONz7+WtcUKGu+17ckj1i1xhUxgcG7HJZpoYSRlwqtdlUuZNwMGtFpK+zRecnNpqNPw2t/2ySWoopkH4IE16D/+9kI18s6fevlxx59uXyPOQP5GsmM/vxUVy21pQUgo0Wmx/mlDY5frGYaePUti1jwoEU/s8UbdA87K/YonQT5XSOgD/qe7AsgOCOvZQIjzmHhJBvb1buy4HNW2wXWUO5Z6vFBuIHTGa0GMtboQfP92MQdZecKwZvmzyrPnjPvOSgbUzcQrNk+U3FcXKNR0o+2meMTowBf6waBSH+bKvCqbwR+N/mTkxg0OG2FFKaD/o/gJESQYZWXzxiMUFsEE74fs9YuZXIkpiLAlckHF9oISVbvlz8+sdkfOJV6P+8OdqWGLiccJ2a6UptvMWhNsP4aeMdHLv1idaaMWzITSZHGLXgSTYsuBhEbUqZmasRZz7+Gus6qyR482irC2oRDVpau5LEIcWxXsNfsXYB+YbU3zS6Z21qcWgsf0XdzsonlIZDvWjGX/tZuaEmwrf9BM5aJ7G/iUTQxMCP88BnnK1qnhMym12DASoaZvXnJ4Dc5jX4883A5OR06Ctmq1bO/kVKsSy+DF2cS6fv0OVib1tj56C3tLYC03tbdVTM3B4TQoUfIblPjHLOIENvQJgh4Z85MWxGqJdiwZE=",
+   "salt": "2aL67lXQIybDBSSbCLSAhA==",
+   "iv": "+0UTQofKTHpEUu2F",
+   "data": "5vEwaIGCOpAu+9pDKwrUC1vXUtr91zQj0rAJ5BjKzZdvbqLRqCSeaSseS+9+6Ymd2BUtfyPGOt3iOi3ojU/y4kMVFrdeEgGL3+7smuOSuMUNOVxJu1Pw5p/SgRnc1JfINXunX74skkNWK0bzL46EO0qNond2yASwY4t6PkbWjD1ipMvsqMQ4Pau8OECScj1f/hN4KWannQ9bs7ephHNGNWMTICmeC+SpgxZyNQvYhOKojCd0x0GthCazqw1scB7iE+Cb6kAzT/btIAw9hwJc2mFtU+G29F0BlJjeNh3nfYOX4EiVcc/B7+U++MlrbgweiAcW09YGnJGqkskZWRLu03iWHuGYeAut4wqly8w97WDDhW7WYL7ESGsWlqNq6zalLBFrMaKeFLu1vqRmRoVtSpUS4okO+jCx5qzTaztskqrzzY88M1dGljLGPra0l2clh+3Iu2A24K2rKcXXi3GEIPQGvJikz/5pU4ip/6vXj/uJo0sKIXKEpcItvHby29QVmnxNsp7BC+7EFPtf5V5B5UYx19hbLEYC8a9qoTZnY0+FpUlyqSZaY3q/u5UM2AnlMmsuKeYkiIrYT8O9oBZN/jquDNI7lHpS8QnBAnPWExX7GmLeyWgJsQMJGyvnQvT/szPwyhAX9SVIMNysnidoBvoSXenuSmgQeY0vexdEiyWYCATdOc3nzc1mZMd39uawegTmvjr5+60+eEYk57Uikj2LWDhA5l4=",
    "bild": "bilder/stormnatten/dator.jpg"
   },
   {
@@ -284,9 +284,9 @@
    "text": "Kodlåset har fyra siffror.",
    "falt": "Kod",
    "siffror": true,
-   "salt": "Vd0xdO8wkegCVmPW2dm7zQ==",
-   "iv": "uNs6fY5NA78YF7/B",
-   "data": "BZ/mL0Hh4zHwQPrl1QgmVm++zfNJi0gvJsHI9EdHsX2ASEdiD7u7rALAXHGukQTvBeRpEu30UyniFfQrVdVsI8YRgXaqztYNeIHnHvxuyimqb5dOEMfvJ9rjaks0oXQkz/JfFkUp5mM2OkBB3Nw4QGUSoBMHUBx7wTtqi0gR5iTva4kp7Ic2tTBmIR8qD4UqvqinaLRui+tR7pz9khYYx4T/BkmzE/phHIF/2nRgl4ETqiIXDto+22eGHhcCCZFtkqaEgJhh7B7N5PVvSn3MRNltaZF+6Ksjn3G3vhwB32Lg+shMvkTImZECRK2P+gYcmfrIhAVLc7eqvkBCrQDesy6eEdLJGMhYR49jCcS8NV+WGz1H3vA4nfWxVi72vv36YR3bSPjD0ZXeae/ocHagPHefIkqsYxMAl7Le6WLMKqCCWjB/WvFa1yz/mIBBQfbabbQgR8k3F/6VhCC9JcqXnZIoVnhDmz8kBJpvH1O+UwKNAqniYyHknnEGOUKgv2Gy3F0R6Ed+etWRUikPGAoNIqTNTU43uPbJpouNDeWeijpva3RkGGBROfB/49oYFTzg5y2ESFz6Qafj2C9vJpe3mTpRhf7CuWOYXNk+qJVoTe3tfA2rza/dVE0dCNNJUUfUTKIUZaBn143LJ2L6W8ahrE2bi9uPkvE6L3Us9+yZuR2kBVbahZuGH0dvGR9aUJv2TWQIB5fDgfu+nZlpaBkEnWEveWwoXfq6zNvyqfFuNq12qf4hJ3IfDQtuaD9TCgkUkxvyD40drYz4hs2WusZxMxxM8LHRdiI6hP6jZynAg4qK0jD1b6jJ3AwgCnsZfsKgd6QEPq4Yc4gSQD+Ze6OM1XkDxO9wKWNqS2PitMEyRbvVqVQYbNmyzS/A5uwMbJhQk/RMIAlNRowIDXP/qb1uawzjU+V1L0kEKEuF9ColpaPCMhqVxf46mgjkB2JD+fw0fDy3WRA5Isszrd3r/TLN+fMOohdKfT7RU51AbAidMKgcAC97zsodWXooVqg4PWXSlN/fC7hUHk5tnfYU8Mra15BgCdxj2QGf4CvZLpqDG8pfy0xl/djCEs0EvQG93J4FBPIHZqZ5VzEkIzDvXESU+2fK7f1/aEUDbYOmj7kp9us5jmT7wz+Cq5DupGrPt1Gga1Ia1Lgd1nqYTiRyXPNMBoB7STbDcM4EWLl+5QZVE3K0miT/o9MjHmRMggblb5imudnFFpiAEc22MeJOBfZpOAlKGQxqmfui4MgOBsoWOBhiJjmAFTorjZXj5AieSTO/iEcNGl59eQ=="
+   "salt": "656uJuNyknHpRUARiPc3fQ==",
+   "iv": "x2aLyI6wrmsZdrWF",
+   "data": "OPEmY39biAkp045SxZ7xf8fBn43yXm4m7FgtUFGXPHoTCL4ULwVdYeONtCdYW1VZWm2O5bMELqnUN/0mRBtPB3RN4BqdTb7kkx3smbKOEn53hf1JhP4LUCVnWDVcjJhwpc3T9spHprPmn5h/Jzn4qTdWptKgdXilIP86AjZm6VL4GmFy2DbD/7/iOqou+IelE40/ub4Dx0W51uuNTCXjxrbsr8AxbbTtpHEqQOVF9k/YigaB88WLzdTRaRHkva+pkQnaUPyfWcJVgwMTAcLaSKdjXrydZof/bte/MzTiE8CAu8kv1LsD0qSSuF4JNsmN82Pn1zHDGcDCEN0UQWQgU8GN7ZXUmDUVi0G2mblYwHnUp20wOieWuJ53KFXb/dlG6Jq+7p13KmEpf5MaSLt9pG+Uns0ij5ajPK5JqujoC5p9KqPam0M4wFUxiJT0YlmMphXOJG8qctS89XtHwdGiXK21tJO7IO4DCg7lJ6CBUGMKaEFimorNt4ubFitp9eny8sOSQKGXpKbfYC6tRYHkjvBrWHaAdAto8BWhyrQ5yDkDguM6kOgJpqIj9oXGkc4nzHFyyl02i8lRshP4Hb+wu/uxka1UULfL8SsFZDfB7iWgP5IPYr39xmOOe1jL3ig+Lqk1Rhwz9JhjRtCrXG/J8KZuxnjeEMT5w4bcWGsmn8tMaxbLECg8kIWQ3KA/By4Ao+1bgBasMObPKZK6bBvPEY0RFH+bvtfu8ipARJ8PEoEW1A8AqjM+TaUMmAm+zRJ2NJPh+3rC+UTMTrQkYfWxzCQpafHr5FAjFZyeWH9AOLispJKiidmvdCrWNF4Y23HMv4gmjj3PQf+exfMtT6F+8ZE/z9wG1d6txU/CcTR2yEx7yZf4DR/BrwKwgE6TH6HtksZx+lJJg0APWMyCj1L+bX9a9CyFdbZabiSKSv+mi+5QzEbfw9OoeXTvD63b8OZWeFNro32QpnhHd5toRhSIGpZCK51J8KQrlggLAF6FaWotrfqPrxOodA=="
   }
  ],
  "svarText": "Skriv först ner vilka bevis ni har på papper. När ni lämnar in visas facit.",
