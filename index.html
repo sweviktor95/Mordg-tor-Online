@@ -19,7 +19,7 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 .card:hover h2{text-decoration:underline}
 #case .pic svg{display:block;width:100%;border-radius:0 0 8px 8px}#case h1{font-size:clamp(34px,9vw,52px);font-weight:800;margin:22px 0 12px}#case p{max-width:62ch}
 .val{display:grid;gap:14px;margin-top:22px}@media(min-width:760px){.val{grid-template-columns:1fr 1fr}}.val>*{border-radius:8px;padding:18px;color:inherit;text-decoration:none}.val h2{font-size:24px}.val p{margin:6px 0 0}
-.val .on{background:var(--red);color:#1c0a06}.val .off{border:1px dashed #5d8587;color:var(--mut)}
+.val .on{background:var(--red);color:#1c0a06}.val .off{border:1px solid #5d8587;color:var(--ink)}
 .oms{display:block;position:relative}.oms img,#case .pic img{display:block;width:100%;height:auto}.oms h2{position:absolute;left:0;right:0;bottom:0;padding:0 18px 14px;font-weight:800;font-size:clamp(23px,6.6vw,31px);color:#fff;text-shadow:0 2px 14px #000,0 0 3px #000}#case .pic img{border-radius:8px}#case.har .pic{margin-bottom:0}@media(min-width:760px){#case.har h1{position:relative;margin:-96px 0 62px 28px;color:#fff;text-shadow:0 2px 16px #000}}.back{display:inline-flex;align-items:center;min-height:48px;color:var(--ink);font-weight:700;text-decoration:none}
 #play h1{font-size:34px;margin:4px 0 16px}
 .sec h2{font-size:23px;margin:30px 0 10px}.item{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #2c5a60;color:inherit;text-decoration:none;min-height:60px}
@@ -51,7 +51,7 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 </style>
 <main id="lib"><div class="wrap"><header class="top"><h1>Mordgåtor online</h1><p>Välj ett fall, läs bevisen och avslöja mördaren tillsammans.</p></header><div class="cards" id="cards"></div></div></main>
 <main id="case" hidden><div class="wrap"><a class="back" href="#">‹ Alla mordgåtor</a><div class="pic" id="cpic"></div><h1 id="ctit"></h1><p id="ctxt"></p><p class="facts" id="cfac"></p>
-<div class="val"><a class="on" id="con"><h2>Spela online</h2><p>Allt material finns i mobilen eller datorn. Ni behöver bara papper och penna.</p></a><div class="off"><h2>Skriv ut</h2><p>Kommer senare. Då kan ni spela med bevisen på riktigt papper.</p></div></div></div></main>
+<div class="val"><a class="on" id="con"><h2>Spela online</h2><p>Allt material finns i mobilen eller datorn. Ni behöver bara papper och penna.</p></a><a class="off" id="cut" target="_blank"><h2>Skriv ut</h2><p>Allt i en PDF, dubbelsidigt på A4. Läs sidan 3 först, där står hur ni delar upp högen.</p></a></div></div></main>
 <main id="play" hidden><div class="wrap" style="padding-bottom:0"><a class="back" id="pback">‹ Tillbaka</a><h1 id="ptit"></h1></div>
 <div class="wrap sec"><div id="list"></div><h2>När ni är redo</h2><div id="end"></div><p style="margin-top:28px;color:var(--mut);font-size:15px">Personerna och händelserna är påhittade. Foton är skapade med AI.</p><p><button class="ghost" id="reset">Börja om från början</button></p></div></main>
 <main id="doc" hidden><div class="bar"><a id="dback">‹ Alla dokument</a><b id="ttl"></b></div><div class="wrap"><div id="body"></div><nav class="nav" id="nav"></nav></div></main>
@@ -111,7 +111,7 @@ async function route(){
   $('nav').innerHTML='';
   if(!info){document.title='Mordgåtor online';show('lib');scrollTo(0,0);return}
   document.title=info.titel+' | Mordgåtor online';
-  if(!p){show('case');$('cpic').innerHTML=info.bild.replace(/(id="|url\(#)([a-z]\d)/g,'$1x$2');$('case').classList.toggle('har',!!info.omslag);$('ctit').textContent=info.titel;$('ctxt').textContent=info.text;$('cfac').textContent=[info.niva,info.tid,info.spelare,info.alder].join(' · ');$('con').href=`#${c}/online`;scrollTo(0,0);return}
+  if(!p){show('case');$('cpic').innerHTML=info.bild.replace(/(id="|url\(#)([a-z]\d)/g,'$1x$2');$('case').classList.toggle('har',!!info.omslag);$('ctit').textContent=info.titel;$('ctxt').textContent=info.text;$('cfac').textContent=[info.niva,info.tid,info.spelare,info.alder].join(' · ');$('con').href=`#${c}/online`;$('cut').href=`utskrift/${c}.pdf`;scrollTo(0,0);return}
   try{await fetchCase(c)}catch{if(location.hash===at){show('doc');$('dback').href='#'+c;$('ttl').textContent='';$('body').innerHTML='<div class="panel"><h2>Fallet kunde inte laddas</h2><p>Kontrollera din uppkoppling och ladda om sidan.</p></div>'}return}
   if(location.hash!==at)return;
   id=c;F=window.FALL[c];load();
