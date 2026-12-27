@@ -111,7 +111,7 @@ async function route(){
   $('nav').innerHTML='';
   if(!info){document.title='Mordgåtor online';show('lib');scrollTo(0,0);return}
   document.title=info.titel+' | Mordgåtor online';
-  if(!p){show('case');$('cpic').innerHTML=info.bild;$('case').classList.toggle('har',!!info.omslag);$('ctit').textContent=info.titel;$('ctxt').textContent=info.text;$('cfac').textContent=[info.niva,info.tid,info.spelare,info.alder].join(' · ');$('con').href=`#${c}/online`;scrollTo(0,0);return}
+  if(!p){show('case');$('cpic').innerHTML=info.bild.replace(/(id="|url\(#)([a-z]\d)/g,'$1x$2');$('case').classList.toggle('har',!!info.omslag);$('ctit').textContent=info.titel;$('ctxt').textContent=info.text;$('cfac').textContent=[info.niva,info.tid,info.spelare,info.alder].join(' · ');$('con').href=`#${c}/online`;scrollTo(0,0);return}
   try{await fetchCase(c)}catch{if(location.hash===at){show('doc');$('dback').href='#'+c;$('ttl').textContent='';$('body').innerHTML='<div class="panel"><h2>Fallet kunde inte laddas</h2><p>Kontrollera din uppkoppling och ladda om sidan.</p></div>'}return}
   if(location.hash!==at)return;
   id=c;F=window.FALL[c];load();
