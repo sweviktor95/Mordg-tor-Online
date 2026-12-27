@@ -20,7 +20,7 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 .val{display:grid;gap:14px;margin-top:22px}@media(min-width:760px){.val{grid-template-columns:1fr 1fr}}.val>*{border-radius:8px;padding:18px;color:inherit;text-decoration:none}.val h2{font-size:24px}.val p{margin:6px 0 0}
 .val .on{background:var(--red);color:#1c0a06}.val .off{border:1px dashed #5d8587;color:var(--mut)}
 .back{display:inline-flex;align-items:center;min-height:48px;color:var(--ink);font-weight:700;text-decoration:none}
-.how{background:var(--bg2);padding:20px 0}.how ul{margin:10px 0 0;padding-left:20px}.how .wrap{padding-bottom:0}#play h1{font-size:34px;margin:4px 0 16px}
+#play h1{font-size:34px;margin:4px 0 16px}
 .sec h2{font-size:23px;margin:30px 0 10px}.item{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #2c5a60;color:inherit;text-decoration:none;min-height:60px}
 .item .k{font:700 16px "Courier Prime",monospace;color:var(--mut);width:36px;flex:none}.item .face svg{width:44px!important;height:55px;border:0!important}.item b{display:block;font-size:18px;line-height:1.25}.item small{font-size:15px;color:var(--mut)}.item .r{margin-left:auto;font-size:14px;color:var(--mut);flex:none}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #2c5a60}.bar a{color:var(--ink);text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}.bar b{margin-left:auto;text-align:right;line-height:1.2}
@@ -52,7 +52,6 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 <main id="case" hidden><div class="wrap"><a class="back" href="#">‹ Alla mordgåtor</a><div class="pic" id="cpic"></div><h1 id="ctit"></h1><p id="ctxt"></p><p class="facts" id="cfac"></p>
 <div class="val"><a class="on" id="con"><h2>Spela online</h2><p>Allt material finns i mobilen eller datorn. Ni behöver bara papper och penna.</p></a><div class="off"><h2>Skriv ut</h2><p>Kommer senare. Då kan ni spela med bevisen på riktigt papper.</p></div></div></div></main>
 <main id="play" hidden><div class="wrap" style="padding-bottom:0"><a class="back" id="pback">‹ Tillbaka</a><h1 id="ptit"></h1></div>
-<section class="how"><div class="wrap"><h2>Så spelar ni</h2><ul><li>Öppna samma länk i era egna mobiler, eller samlas kring en dator.</li><li>Anteckna på papper. Rita en tidslinje och ett relationsträd som visar hur alla hänger ihop.</li><li>Dela upp dokumenten och berätta för varandra vad ni hittar.</li><li>Jämför uppgifterna med varandra och dra era egna slutsatser.</li></ul></div></section>
 <div class="wrap sec"><div id="list"></div><h2>När ni är redo</h2><div id="end"></div><p style="margin-top:28px"><button class="ghost" id="reset">Börja om från början</button></p></div></main>
 <main id="doc" hidden><div class="bar"><a id="dback">‹ Alla dokument</a><b id="ttl"></b></div><div class="wrap"><div id="body"></div><nav class="nav" id="nav"></nav></div></main>
 <script src="fall/lista.js"></script>
