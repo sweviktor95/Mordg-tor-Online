@@ -46,7 +46,7 @@ input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;bor
 #torn svg{width:100%;display:block;touch-action:pan-y}#torn g.p{cursor:grab;touch-action:none}#solve{margin-top:12px}
 .sheet svg[viewBox="0 0 100 125"]{align-self:flex-start}.hd span{display:none}#torn{user-select:none;-webkit-user-select:none}
 .type table{font-family:"Source Sans 3",sans-serif}.sheet td,.sheet th{overflow-wrap:break-word}#hl section{border-top:1px solid #3a686d;padding:14px 0}#hl p{margin:4px 0 0}
-.tip{background:#ffe9e2;color:#2a120c;border-radius:4px;padding:14px 15px;margin-bottom:14px}.tip p{margin:4px 0 0}.sheet small{font-size:13px;color:#555}
+.akt{display:flex;gap:16px;align-items:center;background:#f4f1e8;color:#1b1b1b;padding:18px 16px;margin:30px 0 4px;border-radius:2px}.akt svg{width:56px;flex:none;fill:none;stroke:#234;stroke-width:2.5}.akt h2{margin:2px 0 4px;font-size:clamp(19px,5.6vw,25px)}.akt p{margin:0;font-size:15px}.akt small{font-size:14px;color:#444}.foto{margin:0 0 22px}.foto svg{display:block;width:100%;border:6px solid #f4f4f0;box-shadow:0 1px 5px #0007}.foto figcaption{margin-top:8px;font-size:15px}.nt{margin:0 0 12px;padding-left:20px}.tip{background:#ffe9e2;color:#2a120c;border-radius:4px;padding:14px 15px;margin-bottom:14px}.tip p{margin:4px 0 0}.sheet small{font-size:13px;color:#555}
 </style>
 <main id="lib"><div class="wrap"><header class="top"><h1>Mordgåtor online</h1><p>Välj ett fall, läs bevisen och avslöja mördaren tillsammans.</p></header><div class="cards" id="cards"></div></div></main>
 <main id="case" hidden><div class="wrap"><a class="back" href="#">‹ Alla mordgåtor</a><div class="pic" id="cpic"></div><h1 id="ctit"></h1><p id="ctxt"></p><p class="facts" id="cfac"></p>
@@ -72,8 +72,8 @@ async function unlock(word){
     return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(l.iv)},key,bytes(l.data)))}catch{return null}}
 const item=(h,k,t,s,face,r)=>`<a class="item" href="#${id}/${h}"><span class="k">${k}</span>${face?`<span class="face">${face}</span>`:''}<span><b>${t}</b><small>${s}</small></span><span class="r">${r||''}</span></a>`;
 function list(){
-  $('list').innerHTML=F.groups.map(([n,ids])=>`<h2>${n}</h2>`+ids.map(i=>{const d=F.docs.find(d=>d.id===i);return item(i,d.kod,d.titel,d.text,d.face,st.read.includes(i)?'Läst':'')}).join('')).join('');
-  $('end').innerHTML=item(F.las.id,F.las.kod,F.las.titel,st.word?'Öppet':'Låst. Kräver en kod.')+item('ledtradar','?','Ledtrådar','Visas en i taget')+item('svar','!','Lämna in ert svar','Visar lösningen')}
+  $('list').innerHTML=F.groups.map(([n,ids,u])=>(u?`<div class="akt"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M24 14V36M16 20H32M12 28Q14 36 24 37Q34 36 36 28"/><circle cx="24" cy="11" r="3"/></svg><div><small>Norrskata polisdistrikt</small><h2>${n}</h2><p>${u}<br>Dnr 19-0818</p></div></div>`:`<h2>${n}</h2>`)+ids.map(i=>{const d=F.docs.find(d=>d.id===i);return item(i,d.kod,d.titel,d.text,d.face,st.read.includes(i)?'Läst':'')}).join('')).join('');
+  $('end').innerHTML=item(F.las.id,F.las.kod,F.las.titel,st.word?'Öppet':'Låst. Kräver en kod.')+item('ledtradar','?','Ledtrådar','Visas en i taget')+item('svar','!','Lämna in ert svar','Visar facit')}
 async function lock(){
   const at=location.hash,l=F.las,h=st.word&&await unlock(st.word);
   if(location.hash!==at)return;
@@ -85,7 +85,7 @@ function hints(){const H=secret().hints;
   const draw=()=>{$('hl').innerHTML=H.slice(0,st.h).map(([a,b],i)=>`<section><b>${i+1}. ${a}</b><p>${b}</p></section>`).join('');$('hb').hidden=st.h>=H.length;$('hb').textContent=`Visa ledtråd ${st.h+1} av ${H.length}`};
   $('hb').onclick=()=>{st.h++;save();draw()};draw()}
 function answer(){
-  $('body').innerHTML=`<form class="panel" id="sf"><h2>Ert svar</h2><p>${F.svarText}</p>`+F.fragor.map((f,i)=>`<label for="q${i}">${f.q}</label>`+(f.tid?`<input id="q${i}" type="time" required>`:`<select id="q${i}" required><option value="">Välj</option>${f.val.map(v=>`<option>${v}</option>`).join('')}</select>`)).join('')+'<button class="btn">Lämna in och visa lösningen</button></form>';
+  $('body').innerHTML=`<form class="panel" id="sf"><h2>Ert svar</h2><p>${F.svarText}</p>`+F.fragor.map((f,i)=>`<label for="q${i}">${f.q}</label>`+(f.tid?`<input id="q${i}" type="time" required>`:`<select id="q${i}" required><option value="">Välj</option>${f.val.map(v=>`<option>${v}</option>`).join('')}</select>`)).join('')+'<button class="btn">Lämna in och visa facit</button></form>';
   $('sf').onsubmit=e=>{e.preventDefault();const s=secret(),ok=F.fragor.map((f,i)=>$('q'+i).value===s.ratt[i]),n=ok.filter(Boolean).length;
     $('body').innerHTML=`<div class="panel" style="margin-bottom:14px"><h2>${ok[0]?(n===ok.length?'Fallet är löst!':'Ni hittade mördaren!'):'Mördaren kom undan.'}</h2><p>${n} av ${ok.length} rätt.</p>${F.fragor.map((f,i)=>`<p><b>${f.q}</b><br>${ok[i]?'Rätt':'Fel'}: ${s.ratt[i].replace(':','.')}</p>`).join('')}<p>${s.efter}</p></div>`+s.html;
     $('nav').innerHTML='<a href="#">Välj en ny mordgåta ›</a>';scrollTo(0,0)}}
