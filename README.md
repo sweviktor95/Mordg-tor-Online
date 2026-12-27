@@ -10,6 +10,7 @@ https://sweviktor95.github.io/Mordg-tor-Online/
 - `fall/lista.js`: alla fall som visas på startsidan
 - `fall/<id>.js`: ett fall per fil
 - `utskrift/<id>.pdf`: fallet för utskrift, där varje dokument börjar på ett eget papper
+- `ikon/` och `manifest.webmanifest`: ikonen på hemskärmen
 - `bilder/<id>/`: foton till fallet, skapade med AI
 
 Sidan är statisk och behöver inget byggsteg. Utskriftsversionen ligger färdig som PDF.
