@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mordgåtor online</title>
+<meta name="claude:search" content="Mordgåtor att lösa tillsammans, en murder mystery case file game på svenska. Spelare öppnar fallakten i mobilen, läser förhör och bevis, pusslar ihop ett brev, knäcker en kod och lämnar in sitt svar. Mörkt havstema med papperslika dokument.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bitter:wght@400;700;800&family=Caveat:wght@500&family=Courier+Prime:wght@400;700&family=Gelasio:wght@400;700&family=Kalam&family=Source+Sans+3:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c3035;--bg2:#154249;--ink:#f3f6f1;--mut:#b4cbca;--red:#e4513b}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:auto;padding:0 16px 48px}h1,h2,h3{font-family:Bitter,serif;line-height:1.1;margin:0}[hidden]{display:none!important}
+.btn,button{font:700 17px "Source Sans 3",sans-serif;min-height:48px;border:0;border-radius:6px;background:var(--red);color:#1c0a06;padding:10px 18px;cursor:pointer}
+.ghost{background:none;color:var(--ink);border:1px solid #5d8587}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+input,select{font:17px "Source Sans 3",sans-serif;min-height:48px;width:100%;border:1px solid #888;border-radius:6px;padding:8px 12px;background:#fff;color:#111}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero svg{display:block;width:100%;max-height:52vh}.hero .wrap{padding-bottom:20px}.hero h1{font-size:clamp(34px,10vw,52px);font-weight:800;margin:18px 0 12px}.hero p{margin:0 0 18px;max-width:60ch}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.how{background:var(--bg2);padding:24px 0}.how ul{margin:12px 0 0;padding-left:20px}.how .wrap{padding-bottom:0}
+.sec h2{font-size:23px;margin:30px 0 10px}.item{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #2c5a60;color:inherit;text-decoration:none;min-height:60px}
+.item .k{font:700 16px "Courier Prime",monospace;color:var(--mut);width:36px;flex:none}.item .face svg{width:44px!important;height:55px;border:0!important}.item b{display:block;font-size:18px;line-height:1.25}.item small{font-size:15px;color:var(--mut)}.item .r{margin-left:auto;font-size:14px;color:var(--mut);flex:none}
+</style>
+<main id="home">
+<header class="hero"><svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="400" height="230" fill="#071d22"/><circle cx="318" cy="48" r="20" fill="#e9efe2"/><g fill="#cfe0dc"><circle cx="40" cy="30" r="1.2"/><circle cx="95" cy="62" r="1"/><circle cx="150" cy="24" r="1.3"/><circle cx="215" cy="50" r="1"/><circle cx="262" cy="20" r="1.2"/><circle cx="372" cy="90" r="1.1"/><circle cx="20" cy="88" r="1"/></g><path d="M0 146H400V230H0Z" fill="#0c3035"/><path d="M0 146Q30 126 62 122T120 104Q160 96 196 118T270 146Z" fill="#04130f"/><g fill="#04130f"><path d="M74 122l8-32 8 32zM90 116l9-38 9 38zM168 110l8-30 8 30zM186 118l7-26 7 26z"/></g><path d="M112 108V86l18-13 18 13v22z" fill="#7d2a20"/><path d="M108 88l22-17 22 17z" fill="#2b0f0b"/><rect x="120" y="92" width="8" height="8" fill="#f4e3a1"/><rect x="133" y="92" width="8" height="8" fill="#0b1f22"/><path d="M214 146v-20h26v20z" fill="#7d2a20"/><path d="M210 127l17-11 17 11z" fill="#2b0f0b"/><path d="M240 142h34v3h-34zM252 142v12M268 142v12" fill="#241a12" stroke="#241a12" stroke-width="2"/><path d="M305 74L318 230 330 74Z" fill="#e9efe2" opacity=".07"/><path d="M296 158h72l-8 14h-56z" fill="#e4513b"/><path d="M312 158v-13h30l5 13z" fill="#e9efe2"/><path d="M317 148h7v6h-7zM328 148h7v6h-7z" fill="#0c3035"/><g stroke="#4c7f82" stroke-width="1.5" stroke-linecap="round"><path d="M20 172h46M100 190h60M200 176h40M280 186h100M40 210h80M190 214h110"/></g></svg>
+<div class="wrap"><h1>Sista båten från Gråharun</h1><p>Natten efter kräftskivan 2019 dog Henrik Wallmark i sitt båthus. Sex personer förhördes. Flera ljög, och fallet lades ner. Nu är det er tur.</p><div class="row"><a class="btn" href="#a1" style="text-decoration:none">Öppna fallet</a></div></div></header>
+<section class="how"><div class="wrap"><h2>Så spelar ni</h2><ul><li>2–5 personer, ungefär 1,5–2 timmar. Medelsvår, från cirka 13 år.</li><li>Alla öppnar samma länk i sin egen mobil. Ta fram papper och penna för gemensamma anteckningar.</li><li>Dela gärna upp dokumenten mellan er och berätta för varandra vad ni hittar.</li><li>Dokumenten stämmer, men alla människor talar inte sanning.</li></ul></div></section>
+<div class="wrap sec"><div id="list"></div><h2>När ni är redo</h2>
+<a class="item" href="#kuvert-b"><span class="k">B</span><span><b>Kuvert B</b><small id="bst">Låst. Öppnas med ett kodord.</small></span></a>
+<a class="item" href="#ledtradar"><span class="k">?</span><span><b>Ledtrådar</b><small>Åtta stycken, en i taget</small></span></a>
+<a class="item" href="#svar"><span class="k">!</span><span><b>Lämna in ert svar</b><small>Visar lösningen</small></span></a>
+<p style="margin-top:28px"><button class="ghost" id="reset">Börja om från början</button></p></div>
+</main>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #2c5a60}.bar a{color:var(--ink);text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}.bar b{margin-left:auto;text-align:right;line-height:1.2}
+#doc .wrap{padding:14px 10px 40px}.nav{display:flex;justify-content:space-between;gap:10px;padding:14px 0}.nav a{color:var(--ink);text-decoration:none;border:1px solid #5d8587;border-radius:6px;padding:11px 14px;flex:1;font-weight:700}.nav a:last-child{text-align:right}
+.panel{background:var(--bg2);border-radius:6px;padding:20px 16px}.panel h2{font-size:26px;margin-bottom:10px}.panel label{display:block;margin:14px 0 4px;font-weight:700}.panel .btn{margin-top:16px}
+/* dokumenten */
+.sheet{background:#fff;color:#1b1b1b;padding:20px 15px 26px;font-size:16.5px;line-height:1.45;border-radius:2px;margin-bottom:14px;overflow:hidden}
+.sheet p{margin:0 0 12px}.sheet h1{font-size:24px!important;margin:0 0 10px}.sheet h2{font-size:18px;margin:20px 0 8px}.sheet svg{max-width:100%;height:auto}
+.type{font-family:"Courier Prime",monospace;font-size:16px}.type h2{font-family:"Courier Prime",monospace;text-transform:uppercase}
+.hd{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #222;padding-bottom:6px;margin-bottom:14px;font:700 13px "Courier Prime"}.hd b{font-size:17px}.hd span{white-space:nowrap}
+.sheet table{border-collapse:collapse;width:100%;font-size:15px!important}.sheet td,.sheet th{border:1px solid #888;padding:6px 7px;text-align:left;vertical-align:top}.sheet th{background:#e8e8e4}
+.stamp{display:inline-block;border:3px solid #a22;color:#a22;font:700 19px "Courier Prime";padding:4px 12px;transform:rotate(-6deg);border-radius:6px;margin:10px 4px}
+.hand{font-family:Caveat,cursive;font-size:24px!important;line-height:1.3!important;background:none!important}.note{font-family:Kalam,cursive;color:#234a8c;font-size:16px!important}
+.cut{border:1px dashed #888;padding:14px!important}.iv .f{font-weight:700;margin-bottom:3px}
+.sheet [style*="display:grid"]{grid-template-columns:minmax(0,1fr)!important}.sheet [style*="repeat(5"]{grid-template-columns:repeat(4,1fr)!important;gap:16px 10px!important}
+.sheet [style*="span 2"]{grid-column:auto!important}.sheet [style*="columns:2"]{columns:1!important}.sheet [style*="height:255mm"]{height:auto!important;padding:16px!important}
+.sheet [style*="width:122mm"]{width:auto!important;margin:24px 4px 0!important;padding:16px!important}.sheet [style*="width:78mm"]{width:auto!important}
+.sheet [style*="font-size:9pt"],.sheet [style*="font-size:8.5pt"]{font-size:13px!important}.sheet [style*="font-size:10.5pt"],.sheet [style*="font:9.8pt"]{font-size:16px!important}.sheet [style*="9.8pt"]{font:15.5px/1.4 "Courier Prime",monospace!important}
+.sheet [style*="max-width:115mm"]{max-width:84%!important;padding:7px 12px!important;border-radius:12px!important}
+.ink td{font:16.5px/1.15 Caveat,cursive!important;padding:5px 3px!important}.ink th{font-size:12px!important;padding:5px 3px!important}@media(max-width:374px){.ink td{font-size:15px!important}}
+.flags{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}.flags svg{width:100%}
+.sheet svg[viewBox="0 0 100 125"]{width:92px!important;flex:none}
+#torn svg{width:100%;display:block;touch-action:pan-y}#torn g.p{cursor:grab;touch-action:none}#solve{margin-top:12px}
+.sheet svg[viewBox="0 0 100 125"]{align-self:flex-start}.hd span{display:none}#torn{user-select:none;-webkit-user-select:none}
+.type table{font-family:"Source Sans 3",sans-serif}.sheet td,.sheet th{overflow-wrap:break-word}#hl section{border-top:1px solid #3a686d;padding:14px 0}#hl p{margin:4px 0 0}
+</style>
+<main id="doc" hidden><div class="bar"><a href="#fall">‹ Alla dokument</a><b id="ttl"></b></div><div class="wrap"><div id="body"></div><nav class="nav" id="nav"></nav></div></main>
+<script src="fall/sista-baten.js"></script>
+<script>{
+const F=window.FALL,$=i=>document.getElementById(i),KEY='mordgator:gråharun';
+let st={read:[],word:''};try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const secret=()=>JSON.parse(new TextDecoder().decode(bytes(F.slut)));
+const byId=Object.fromEntries(F.docs.map(d=>[d.id,d]));
+async function openB(word){
+  const w=word.toUpperCase().replace(/[^A-ZÅÄÖ]/g,'').replace(/N$/,'');
+  try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(w),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(F.kuvertB.salt),iterations:100000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
+    return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(F.kuvertB.iv)},key,bytes(F.kuvertB.data)))}catch{return null}}
+function list(){
+  $('list').innerHTML=F.groups.map(([n,ids])=>`<h2>${n}</h2>`+ids.map(i=>{const d=byId[i],f=+i.slice(1)-5;return `<a class="item" href="#${i}"><span class="k">${d.kod}</span>${f>=0&&f<6?`<span class="face">${F.faces[f]}</span>`:''}<span><b>${d.titel}</b><small>${d.text}</small></span><span class="r">${st.read.includes(i)?'Läst':''}</span></a>`}).join('')).join('');
+  $('bst').textContent=st.word?'Öppnat. Läs innehållet.':'Låst. Öppnas med ett kodord.'}
+async function kuvert(){
+  const h=st.word&&await openB(st.word);
+  if(location.hash!=='#kuvert-b')return;
+  if(h){$('body').innerHTML=h;return}
+  $('body').innerHTML='<form class="panel" id="bf"><h2>Kuvertet är låst</h2><p>Henrik gömde något i pensionatet. Var? Svaret har tio bokstäver och går att hänga på en vägg.</p><label for="ord">Kodord</label><input id="ord" autocomplete="off" autocapitalize="characters" spellcheck="false"><button class="btn">Öppna kuvertet</button><p id="fel" role="status"></p></form>';
+  $('bf').onsubmit=async e=>{e.preventDefault();const v=$('ord').value;$('fel').textContent='Provar …';if(await openB(v)){st.word=v;save();kuvert();scrollTo(0,0)}else $('fel').textContent='Det ordet öppnar inte kuvertet. Försök igen.'}}
+function hints(){$('body').innerHTML='<div class="panel"><h2>Ledtrådar</h2><p>Åtta ledtrådar, från en första knuff till det avgörande beviset. De visas en i taget.</p><div id="hl"></div><button class="btn" id="hb">Visa ledtråd 1</button></div>';
+  const H=secret().hints,draw=()=>{$('hl').innerHTML=H.slice(0,st.h||0).map(([a,b],i)=>`<section><b>${i+1}. ${a}</b><p>${b}</p></section>`).join('');$('hb').hidden=(st.h||0)>=H.length;$('hb').textContent='Visa ledtråd '+((st.h||0)+1)};
+  $('hb').onclick=()=>{st.h=(st.h||0)+1;save();draw()};draw()}
+function answer(){
+  $('body').innerHTML='<form class="panel" id="sf"><h2>Ert svar</h2><p>Skriv först ner motiv, föremål och vad som spräcker alibit på papper. När ni lämnar in visas lösningen.</p><label for="vem">Vem dödade Henrik?</label><select id="vem" required><option value="">Välj person</option>'+F.docs.slice(4,10).map(d=>`<option>${d.titel}</option>`).join('')+'</select><label for="tid">Vilket klockslag?</label><input id="tid" type="time"><button class="btn">Lämna in och visa lösningen</button></form>';
+  $('sf').onsubmit=e=>{e.preventDefault();const s=secret(),r=$('vem').value===s.vem,t=$('tid').value.replace(':','.')===s.tid;
+    $('body').innerHTML=`<div class="panel" style="margin-bottom:14px"><h2>${r?'Rätt person!':'Fel person.'}</h2><p>${t?'Klockslaget stämmer också.':'Klockslaget var '+s.tid+'.'} Räkna ihop resten av poängen med tabellen längst ner.</p></div>`+s.html;scrollTo(0,0)}}
+function torn(){
+  const NS='http://www.w3.org/2000/svg',order=[5,2,7,0,3,6,1,4],rot=[180,0,180,180,0,180,0,180];
+  $('torn').innerHTML=`<svg viewBox="0 0 160 246"><rect x="5" y="5" width="150" height="108" fill="#eee" stroke="#777" stroke-dasharray="3 2" stroke-width=".6"/><defs>${F.pieces.map((p,i)=>`<clipPath id="k${i}"><path d="${p.d}"/></clipPath>`).join('')}</defs>${F.pieces.map((p,i)=>`<g class="p" data-i="${i}"><g transform="translate(${-p.cx} ${-p.cy})"><path d="${p.d}" fill="#f7f0dc"/><g clip-path="url(#k${i})">${F.letter}</g><path d="${p.d}" fill="none" stroke="#8a8370" stroke-width=".4"/></g></g>`).join('')}</svg>`;
+  const svg=$('torn').firstChild,pos=F.pieces.map((p,i)=>{const s=order[i];return{x:21+39*(s%4),y:148+62*(s>>2),r:rot[i],ok:false}}),gs=[...svg.querySelectorAll('g.p')];
+  const put=i=>gs[i].setAttribute('transform',`translate(${pos[i].x} ${pos[i].y}) rotate(${pos[i].r})`);
+  const lock=i=>{const p=pos[i];p.x=5+F.pieces[i].cx;p.y=5+F.pieces[i].cy;p.r=0;p.ok=true;put(i);svg.insertBefore(gs[i],gs.find((g,j)=>!pos[j].ok)||null)};
+  const pt=e=>{const m=svg.getScreenCTM();return{x:(e.clientX-m.e)/m.a,y:(e.clientY-m.f)/m.d}};
+  const test=i=>{const p=pos[i];if(p.r%360===0&&Math.hypot(p.x-5-F.pieces[i].cx,p.y-5-F.pieces[i].cy)<9)lock(i)};
+  gs.forEach((g,i)=>{put(i);let s=null;
+    g.onpointerdown=e=>{if(pos[i].ok)return;const q=pt(e);s={dx:pos[i].x-q.x,dy:pos[i].y-q.y,x:e.clientX,y:e.clientY,m:false};g.setPointerCapture(e.pointerId);e.preventDefault()};
+    g.onpointermove=e=>{if(!s)return;if(Math.hypot(e.clientX-s.x,e.clientY-s.y)>6)s.m=true;if(s.m){const q=pt(e);pos[i].x=Math.max(5,Math.min(155,q.x+s.dx));pos[i].y=Math.max(5,Math.min(240,q.y+s.dy));put(i)}};
+    g.onpointerup=()=>{if(!s)return;if(!s.m){pos[i].r+=90;put(i)}s=null;test(i)};g.onpointercancel=()=>{s=null}});
+  $('solve').onclick=()=>gs.forEach((_,i)=>lock(i))}
+function route(){
+  const h=location.hash.slice(1),d=byId[h],x={'kuvert-b':['Kuvert B',kuvert],ledtradar:['Ledtrådar',hints],svar:['Ert svar',answer]}[h],on=!!(d||x);
+  $('home').hidden=on;$('doc').hidden=!on;$('nav').innerHTML='';
+  if(!on){list();if(h==='fall')$('list').scrollIntoView();else scrollTo(0,0);return}
+  $('ttl').textContent=d?d.kod+' '+d.titel:x[0];$('body').innerHTML='';
+  if(x)x[1]();else{$('body').innerHTML=d.html;if($('torn'))torn();if(!st.read.includes(h)){st.read.push(h);save()}
+    const n=F.docs.indexOf(d),a=F.docs[n-1],b=F.docs[n+1];$('nav').innerHTML=(a?`<a href="#${a.id}">‹ ${a.kod}</a>`:'')+(b?`<a href="#${b.id}">${b.titel} ›</a>`:'<a href="#kuvert-b">Kuvert B ›</a>')}
+  scrollTo(0,0)}
+$('reset').onclick=e=>{const b=e.target;if(b.dataset.s){st={read:[],word:''};save();delete b.dataset.s;b.textContent='Börja om från början';list();scrollTo(0,0)}else{b.dataset.s=1;b.textContent='Säker? Tryck igen för att nollställa'}};
+addEventListener('hashchange',route);route();
+}</script></body></html>
