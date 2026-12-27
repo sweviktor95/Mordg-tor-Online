@@ -13,7 +13,7 @@
    "kod": "2",
    "titel": "Fyndplatsen",
    "text": "Vedboden",
-   "html": "<div class=\"sheet type\"><div class=\"hd\"><b>PLATSUNDERSÖKNING</b></div><div style=\"display:flex;gap:16px;margin-bottom:14px\"><img class=\"pf\" src=\"bilder/stormnatten/agneta.jpg\" alt=\"Porträtt av Agneta Thorell\" width=\"640\" height=\"800\"><div><b>Agneta Thorell</b><br>Avliden<br>58 år<br>Journalist, rum 6</div></div><p>Plats: Vedboden, 60 meter från huvudbyggnaden<br>Undersökt: Söndag 12 februari 2023, från kl. 14.20, då helikoptern kunde landa</p><p>Agneta låg innanför dörren. Dörren har ingen inre regel, men en kraftig träbom på utsidan. Den som lägger dit bommen låser alltså in den som är där.</p><p>Boden är timrad och saknar fönster. Ingen i de andra husen kan höra rop därifrån i hård vind.</p><h2>Snön</h2><p>Kocken Ibrahim Haddad tog flera bilder klockan 07.35. På dem är snön framför boden helt orörd, bortsett från hans egna spår. Det fanns inga andra spår till eller från boden.</p><h2>Hittat vid boden</h2><p>Under nysnön intill dörren låg en arbetsvante (se beslag). I Agnetas jackficka låg en handskriven lapp (se beslag).</p><h2>Agnetas mobil</h2><p>Den låg avstängd på nattduksbordet i hennes rum. Rummet var låst. Agnetas egen nyckel låg i hennes ficka i boden.</p></div>"
+   "html": "<div class=\"sheet type\"><div class=\"hd\"><b>PLATSUNDERSÖKNING</b></div><div style=\"display:flex;gap:16px;margin-bottom:14px\"><img class=\"pf\" src=\"bilder/stormnatten/agneta.jpg\" alt=\"Porträtt av Agneta Thorell\" width=\"640\" height=\"800\"><div><b>Agneta Thorell</b><br>Avliden<br>58 år<br>Journalist, rum 6</div></div><p>Plats: Vedboden, 60 meter från huvudbyggnaden<br>Undersökt: Söndag 12 februari 2023, från kl. 14.20, då helikoptern kunde landa</p><p>Agneta låg innanför dörren. Dörren har ingen inre regel, men en kraftig träbom på utsidan. Den som lägger dit bommen låser alltså in den som är där.</p><p>Boden är timrad och saknar fönster. Ingen i de andra husen kan höra rop därifrån i hård vind.</p><figure class=\"foto\"><a href=\"bilder/stormnatten/vedbod.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"bilder/stormnatten/vedbod.jpg\" alt=\"Vedboden kl. 07.35, innan dörren öppnades. Foto: Ibrahim Haddad. Spåren är hans.\" width=\"1292\" height=\"853\" loading=\"lazy\"></a><figcaption><b>Bild 1.</b> Vedboden kl. 07.35, innan dörren öppnades. Foto: Ibrahim Haddad. Spåren är hans.</figcaption></figure><figure class=\"foto\"><a href=\"bilder/stormnatten/inne.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"bilder/stormnatten/inne.jpg\" alt=\"Inne i vedboden kl. 14.30.\" width=\"1292\" height=\"853\" loading=\"lazy\"></a><figcaption><b>Bild 2.</b> Inne i vedboden kl. 14.30.</figcaption></figure><h2>Snön</h2><p>Kocken Ibrahim Haddad tog flera bilder klockan 07.35. På dem är snön framför boden helt orörd, bortsett från hans egna spår. Det fanns inga andra spår till eller från boden.</p><h2>Hittat vid boden</h2><p>Under nysnön intill dörren låg en arbetsvante (se beslag). I Agnetas jackficka låg en handskriven lapp (se beslag).</p><h2>Agnetas mobil</h2><p>Den låg avstängd på nattduksbordet i hennes rum. Rummet var låst. Agnetas egen nyckel låg i hennes ficka i boden.</p></div>"
   },
   {
    "id": "d3",
@@ -78,113 +78,120 @@
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>KORTA SAMTAL</b></div><p>Upplysningar från personer som inte misstänktes. Samtalen hölls på söndagen.</p><div style=\"border-top:1px solid #888;padding-top:14px;margin-top:16px\"><div style=\"display:flex;gap:16px;margin-bottom:12px\"><div class=\"pt\"><img class=\"pf\" src=\"bilder/stormnatten/siri.jpg\" alt=\"Porträtt av Siri Wall\" width=\"640\" height=\"800\"></div><div><b>Siri Wall</b><br>41 år<br>Läkare och norrskensforskare, rum 2</div></div><div class=\"iv\"><p class=\"f\">Du höll föredraget.</p><p>Ja, 21.30 till 22.20. Agneta satt längst bak. Hon gick efter tio minuter. Jag såg att hon hade en lapp i handen.</p><p class=\"f\">Du undersökte henne på morgonen.</p><p>Hon hade varit död i flera timmar. Mer kunde jag inte säga utan utrustning.</p></div></div><div style=\"border-top:1px solid #888;padding-top:14px;margin-top:16px\"><div style=\"display:flex;gap:16px;margin-bottom:12px\"><div class=\"pt\"><img class=\"pf\" src=\"bilder/stormnatten/kalle.jpg\" alt=\"Porträtt av Kalle Fors\" width=\"640\" height=\"800\"></div><div><b>Kalle Fors</b><br>56 år<br>Driftansvarig</div></div><div class=\"iv\"><p class=\"f\">Vad gjorde du på lördagskvällen?</p><p>Tankade generator två. Jag började halv tio, och i den kylan tar det sin tid. Klart tio över tio. Sedan satt jag i verkstaden.</p><p class=\"f\">Och senare?</p><p>Vattenpumpen i köket lade av. Ibbe och jag höll på med den från tio i tolv till två.</p><p class=\"f\">Pratade du med Agneta?</p><p>Hon frågade om skoterleder på fredagen. Det var allt.</p></div></div><div style=\"border-top:1px solid #888;padding-top:14px;margin-top:16px\"><div style=\"display:flex;gap:16px;margin-bottom:12px\"><div class=\"pt\"><img class=\"pf\" src=\"bilder/stormnatten/ibrahim.jpg\" alt=\"Porträtt av Ibrahim Haddad\" width=\"640\" height=\"800\"></div><div><b>Ibrahim Haddad</b><br>38 år<br>Kock, kallas Ibbe</div></div><div class=\"iv\"><p class=\"f\">Det var du som hittade henne.</p><p>Jag skulle hämta ved halv åtta. Bommen låg för dörren, på utsidan. Det gör den aldrig när någon är där inne.</p><p class=\"f\">Berätta om kvällen.</p><p>Jag bar in våfflor till föredraget 21.50 och stannade till slutet. Sedan diskade jag. Vid midnatt lagade vi pumpen. Kalle höll lampan och jag skruvade. Han har så dåligt grepp med vänstern.</p><p class=\"f\">Känner du igen vanten vi hittade?</p><p>Den liknar arbetsvantarna i verkstaden. Men alla lånar dem.</p></div></div><div style=\"border-top:1px solid #888;padding-top:14px;margin-top:16px\"><div style=\"display:flex;gap:16px;margin-bottom:12px\"><div class=\"pt\"><img class=\"pf\" src=\"bilder/stormnatten/bengt.jpg\" alt=\"Porträtt av Bengt Öberg\" width=\"640\" height=\"800\"></div><div><b>Bengt Öberg</b><br>68 år<br>Gäst med sin fru Inga, rum 4</div></div><div class=\"iv\"><p class=\"f\">Var ni på föredraget?</p><p>Ja, hela tiden. Det var jag som ordnade gruppfotot. Sedan spelade vi kort med Marcus. Han är urusel på plump.</p></div></div></div>"
   },
   {
-   "id": "d11",
+   "id": "d12",
    "kod": "11",
    "titel": "Karta",
    "text": "Fjället och stationen",
    "html": "<div class=\"sheet bord\"><svg viewBox=\"0 0 174 206\" style=\"width:100%;display:block\" font-family=\"Source Sans 3,sans-serif\" font-size=\"6\"><image href=\"bilder/sista-baten/sjokort.jpg\" width=\"174\" height=\"206\" preserveAspectRatio=\"none\"/><g transform=\"translate(9 9) scale(.9)\" fill=\"#1f1d15\"><text x=\"4\" y=\"13\" font-size=\"10\" font-weight=\"700\" font-family=\"Bitter,serif\">Vargfjället</text>\n<g fill=\"none\" stroke=\"#7b5a34\" stroke-width=\".6\" opacity=\".7\"><path d=\"M4 62Q30 30 52 44T96 22 140 40 170 30\"/><path d=\"M4 74Q34 44 56 56T98 36 142 54 170 44\"/><path d=\"M4 86Q36 58 60 68T100 50 144 68 170 58\"/></g><g fill=\"#6d6a55\" stroke=\"#3d3a2c\" stroke-width=\".7\"><path d=\"M28 56l12-22 12 22z\"/><path d=\"M78 46l16-30 16 30z\"/><path d=\"M130 56l11-20 11 20z\"/></g><g fill=\"#f4f1e4\"><path d=\"M35 43l5-9 5 9-5-3z\"/><path d=\"M87 29l7-13 7 13-7-4z\"/><path d=\"M136 45l5-9 5 9-5-3z\"/></g>\n<g text-anchor=\"middle\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#e2dcc0\" stroke-width=\"1.300\"><text x=\"40\" y=\"65\">Södra toppen</text><text x=\"40\" y=\"72\">1 512</text><text x=\"94\" y=\"55\">Norra toppen</text><text x=\"94\" y=\"62\">1 684</text><text x=\"140\" y=\"65\">Vargtanden</text><text x=\"140\" y=\"72\">1 598</text></g><path d=\"M86 112Q66 92 92 64\" fill=\"none\" stroke=\"#a22\" stroke-dasharray=\"2 1.500\" stroke-width=\".9\"/><text x=\"98\" y=\"80\" font-size=\"5.200\">Gruppens väg 1998</text>\n<rect x=\"6\" y=\"100\" width=\"160\" height=\"96\" fill=\"#f3ead0\" fill-opacity=\".4\" stroke=\"#3d3a2c\" stroke-width=\".7\"/><text x=\"10\" y=\"109\" font-weight=\"700\">Ripstugans fjällstation</text><g fill=\"#7a5a3a\" stroke=\"#333\" stroke-width=\".5\"><rect x=\"58\" y=\"122\" width=\"54\" height=\"24\"/><rect x=\"128\" y=\"116\" width=\"26\" height=\"14\"/><rect x=\"132\" y=\"150\" width=\"14\" height=\"10\"/><rect x=\"18\" y=\"124\" width=\"24\" height=\"12\"/><rect x=\"24\" y=\"162\" width=\"14\" height=\"10\"/></g><g stroke=\"#5a4a2c\" stroke-dasharray=\"2 1.500\" stroke-width=\".9\"><path d=\"M112 132L128 125M112 138L132 154M58 132L42 130M66 146L36 163M141 130V150\"/></g><g font-weight=\"700\" font-size=\"5.800\"><text x=\"85\" y=\"119\" text-anchor=\"middle\">Huvudbyggnad</text><text x=\"141\" y=\"113\" text-anchor=\"middle\">Verkstad</text><text x=\"139\" y=\"168\" text-anchor=\"middle\">Vedbod</text><text x=\"30\" y=\"121\" text-anchor=\"middle\">Personalhus</text><text x=\"31\" y=\"180\" text-anchor=\"middle\">Bastu</text></g><g font-size=\"5\"><text x=\"60\" y=\"154\">Sällskapsrum, bar, reception,</text><text x=\"60\" y=\"160\">kök, gästrum 1–9</text><text x=\"122\" y=\"146\">40 m</text><text x=\"110\" y=\"153\">60 m</text></g><text x=\"60\" y=\"190\" font-size=\"5\">Generatorerna står i verkstaden.</text></g></svg></div>"
   },
   {
-   "id": "d12",
+   "id": "d11",
    "kod": "12",
+   "titel": "Husen",
+   "text": "Verkstaden och sällskapsrummet",
+   "html": "<div class=\"sheet\"><h1>Husen</h1><p>Tryck på en bild för att se den större.</p><figure class=\"foto\"><a href=\"bilder/stormnatten/verkstad.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"bilder/stormnatten/verkstad.jpg\" alt=\"Verkstaden, söndag kl. 15.10. Generator 1 till höger och generator 2 till vänster.\" width=\"1292\" height=\"853\" loading=\"lazy\"></a><figcaption><b>Bild 3.</b> Verkstaden, söndag kl. 15.10. Generator 1 till höger och generator 2 till vänster.</figcaption></figure><figure class=\"foto\"><a href=\"bilder/stormnatten/sallskap.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"bilder/stormnatten/sallskap.jpg\" alt=\"Sällskapsrummet med baren, söndag kl. 15.40.\" width=\"1292\" height=\"853\" loading=\"lazy\"></a><figcaption><b>Bild 4.</b> Sällskapsrummet med baren, söndag kl. 15.40.</figcaption></figure></div>"
+  },
+  {
+   "id": "d13",
+   "kod": "13",
    "titel": "Personal och gäster",
    "text": "Från receptionen",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/brev1-t.webp);--b:url(bilder/sista-baten/brev1-b.webp);--m:url(bilder/sista-baten/brev1-m.webp);padding:36px 32px 44px;\"><b style=\"font-size:19px\">Personal, vecka 6</b><table><tr><td>Ylva Stenmark</td><td>Föreståndare</td><td>sedan 2015</td></tr><tr><td>Nora Kvist</td><td>Reception, bar</td><td>sedan 2022</td></tr><tr><td>Ibrahim Haddad</td><td>Kök</td><td>sedan 2019</td></tr><tr><td>Kalle Fors</td><td>Drift, skotrar, el</td><td>sedan 2010</td></tr></table><p style=\"margin-top:12px\"><b>Gäster</b></p><table><tr><th>Rum</th><th>Namn</th></tr><tr><td>1</td><td>Marcus Lidén</td></tr><tr><td>2</td><td>Siri Wall</td></tr><tr><td>3</td><td>Helena Brandt</td></tr><tr><td>4</td><td>Inga och Bengt Öberg</td></tr><tr><td>5</td><td>Evert Morell</td></tr><tr><td>6</td><td>Agneta Thorell</td></tr><tr><td>7</td><td>Johan Thorell</td></tr></table></div><div class=\"pp\" style=\"--t:url(bilder/sista-baten/block-t.webp);--b:url(bilder/sista-baten/block-b.webp);--m:url(bilder/sista-baten/block-m.webp);padding:44px 26px 130px 13%;\"><b style=\"font:700 19px Bitter,serif\">Tårtlistan 2023</b><p>Hänger i personalköket</p><table><tr><td>4 mars</td><td>Ibbe, 39</td></tr><tr><td>19 juni</td><td>Nora, 28</td></tr><tr><td>2 september</td><td>Ylva, 45</td></tr><tr><td>23 november</td><td>Kalle, 57</td></tr></table></div></div>"
   },
   {
-   "id": "d13",
-   "kod": "13",
+   "id": "d14",
+   "kod": "14",
    "titel": "Väderloggen",
    "text": "Stationens mätare",
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>VÄDER, 11–12 FEBRUARI</b></div><table><tr><th>Tid</th><th>Grader</th><th>Vind</th><th>Snö senaste timmen</th></tr><tr><td>18.00</td><td>−19</td><td>14 m/s</td><td>4 cm</td></tr><tr><td>19.00</td><td>−20</td><td>15 m/s</td><td>4 cm</td></tr><tr><td>20.00</td><td>−21</td><td>16 m/s</td><td>5 cm</td></tr><tr><td>21.00</td><td>−22</td><td>13 m/s</td><td>4 cm</td></tr><tr><td>22.00</td><td>−23</td><td>9 m/s</td><td>3 cm</td></tr><tr><td>22.30</td><td>−24</td><td>3 m/s</td><td>Snöfallet upphör</td></tr><tr><td>23.00</td><td>−25</td><td>1 m/s</td><td>0</td></tr><tr><td>00.00</td><td>−26</td><td>1 m/s</td><td>0</td></tr><tr><td>02.00</td><td>−27</td><td>0 m/s</td><td>0</td></tr><tr><td>04.00</td><td>−27</td><td>1 m/s</td><td>0</td></tr><tr><td>07.00</td><td>−26</td><td>1 m/s</td><td>0</td></tr></table><p style=\"margin-top:12px\">Vägen och skoterleden var avstängda från fredag kl. 21.00 till söndag kl. 13.00.</p></div>"
   },
   {
-   "id": "d14",
-   "kod": "14",
+   "id": "d15",
+   "kod": "15",
    "titel": "Driftjournalen",
    "text": "Skriven för hand i verkstaden",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/loggbok-t.webp);--b:url(bilder/sista-baten/loggbok-b.webp);--m:url(bilder/sista-baten/loggbok-m.webp);padding:34px 8% 46px 6px;\"><h1>Driftjournal</h1><p>Lördag 11 februari 2023</p><table class=\"ink\"><tr><th>Tid</th><th>Åtgärd</th><th>Oljetryck</th><th>Drifttimmar</th><th>Sign</th></tr><tr><td>08.00</td><td>Rond, allt ok</td><td>3,8</td><td>6 112</td><td>KF</td></tr><tr><td>13.30</td><td>Skottat luftintag</td><td>3,8</td><td>6 117</td><td>KF</td></tr><tr><td>18.00</td><td>Rond, allt ok</td><td>3,7</td><td>6 122</td><td>KF</td></tr><tr><td>21.30–22.10</td><td>Tankat generator 2. Nivå före 40 %, efter 88 %</td><td>3,8</td><td>6 126</td><td>KF</td></tr><tr><td>23.50–02.00</td><td>Vattenpump kök, med Ibbe</td><td></td><td></td><td>KF</td></tr></table><p style=\"margin-top:14px;font-size:14px\">Blankett DJ-4. Tomma blanketter finns i pärmen på verkstadsbänken.</p></div></div>"
   },
   {
-   "id": "d15",
-   "kod": "15",
+   "id": "d16",
+   "kod": "16",
    "titel": "Generatorns minne",
    "text": "Automatisk mätning",
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>GENERATOR 2, BRÄNSLENIVÅ</b></div><table><tr><th>Tid</th><th>Nivå</th></tr><tr><td>19.00</td><td>43 %</td></tr><tr><td>20.00</td><td>40 %</td></tr><tr><td>20.15</td><td>Påfyllning startar</td></tr><tr><td>20.25</td><td>Påfyllning klar, 88 %</td></tr><tr><td>21.00</td><td>87 %</td></tr><tr><td>21.30</td><td>85 %</td></tr><tr><td>22.00</td><td>84 %</td></tr><tr><td>22.30</td><td>82 %</td></tr><tr><td>23.00</td><td>81 %</td></tr><tr><td>00.00</td><td>78 %</td></tr></table><p style=\"margin-top:12px\">Utskrift från generatorns eget minne. Bifogad av tekniker, ej granskad.</p></div>"
   },
   {
-   "id": "d16",
-   "kod": "16",
+   "id": "d17",
+   "kod": "17",
    "titel": "Wi-Fi-loggen",
    "text": "Vilka mobiler syntes var",
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>TRÅDLÖST NÄT, LÖRDAG KVÄLL</b></div><p>Varje rad visar när en gästs mobil bytte sändare. Personalens mobiler ligger på ett eget nät och loggas inte.</p><table><tr><th>Tid</th><th>Mobil</th><th>Sändare</th></tr><tr><td>20.05</td><td>Agneta</td><td>Sällskapsrum</td></tr><tr><td>20.40</td><td>Evert</td><td>Rum 1–9</td></tr><tr><td>21.24</td><td>Helena</td><td>Sällskapsrum</td></tr><tr><td>21.26</td><td>Marcus</td><td>Sällskapsrum</td></tr><tr><td>21.27</td><td>Evert</td><td>Sällskapsrum</td></tr><tr><td>21.40</td><td>Johan</td><td>Reception</td></tr><tr><td>21.42</td><td>Agneta</td><td>Gården</td></tr><tr><td>21.56</td><td>Agneta</td><td>Verkstad</td></tr><tr><td>22.05</td><td>Johan</td><td>Rum 1–9</td></tr><tr><td>22.24</td><td>Evert</td><td>Rum 1–9</td></tr><tr><td>22.26</td><td>Helena</td><td>Rum 1–9</td></tr><tr><td>23.38</td><td>Agneta</td><td>Verkstad (sms skickat)</td></tr><tr><td>23.43</td><td>Agneta</td><td>Rum 1–9</td></tr><tr><td>23.44</td><td>Agneta</td><td>Avstängd</td></tr><tr><td>01.04</td><td>Marcus</td><td>Rum 1–9</td></tr></table></div>"
   },
   {
-   "id": "d17",
-   "kod": "17",
+   "id": "d18",
+   "kod": "18",
    "titel": "Radio och satellit",
    "text": "Samtal ut från stationen",
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>SAMTAL, LÖRDAG 11 FEBRUARI</b></div><h2>Fjällräddningens radio</h2><table><tr><td>21.45–21.58</td><td>Ylva Stenmark rapporterar väder och antal gäster</td></tr></table><h2>Satellittelefonen i receptionens bås</h2><table><tr><th>Tid</th><th>Betalas av</th><th>Till</th></tr><tr><td>17.10–17.14</td><td>Rum 3</td><td>Bokförlag, Stockholm</td></tr><tr><td>21.41–22.03</td><td>Rum 7</td><td>Privat nummer, Uppsala</td></tr><tr><td>22.31–22.33</td><td>Rum 1</td><td>Privat nummer, Lund</td></tr></table><p style=\"margin-top:12px\">Samtal i båset kräver rumsnyckel.</p></div>"
   },
   {
-   "id": "d18",
-   "kod": "18",
+   "id": "d19",
+   "kod": "19",
    "titel": "Barens kassarulle",
    "text": "Lördag kväll",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/kvitto1-t.webp);--b:url(bilder/sista-baten/kvitto1-b.webp);--m:url(bilder/sista-baten/kvitto1-m.webp);padding:64px 34px 60px;\"><div class=\"type\"><b>RIPSTUGANS BAR</b><br>Kassa: Nora<br><br>21.28 &nbsp;4 te<br>21.44 &nbsp;2 öl<br>21.49 &nbsp;1 glögg<br>21.53 &nbsp;2 kaffe<br>21.57 &nbsp;1 öl<br>22.02 &nbsp;1 te<br>22.08 &nbsp;2 öl<br>22.24 &nbsp;3 vin<br>22.41 &nbsp;2 vin<br>23.00 &nbsp;STÄNGT</div></div></div>"
   },
   {
-   "id": "d19",
-   "kod": "19",
+   "id": "d20",
+   "kod": "20",
    "titel": "Gruppfotot",
    "text": "Baksidan av bilden",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/gammalt-t.webp);--b:url(bilder/sista-baten/gammalt-b.webp);--m:url(bilder/sista-baten/gammalt-m.webp);padding:52px 30px 46px;\"><div class=\"hand\">Norrskenskvällen, 11 februari 2023<br>Taget med självutlösare 21.52<br><br>Från vänster: Evert, Helena, Inga, jag själv, Marcus, Siri och Ibbe med våfflorna.<br><br>Agneta hade redan gått. Synd!<br>/Bengt</div></div></div>"
   },
   {
-   "id": "d20",
-   "kod": "20",
+   "id": "d21",
+   "kod": "21",
    "titel": "Lappen",
    "text": "Ur Agnetas jackficka",
    "html": "<div class=\"sheet bord\"><p class=\"info\">Framsidan</p><div class=\"pp\" style=\"--t:url(bilder/sista-baten/brevark-t.webp);--b:url(bilder/sista-baten/brevark-b.webp);--m:url(bilder/sista-baten/brevark-m.webp);padding:34px 32px 44px;\"><div class=\"hand\" style=\"font-size:28px!important;letter-spacing:1px\">VEDBODEN 21.45<br>JAG HAR RADIOLOGGEN<br>KOM ENSAM</div></div><p class=\"info\">Baksidan, tryckt text. Papperet är avrivet på mitten.</p><div class=\"pp\" style=\"--t:url(bilder/sista-baten/brevark-t.webp);--b:url(bilder/sista-baten/brevark-b.webp);--m:url(bilder/sista-baten/brevark-m.webp);padding:34px 32px 44px;\"><div style=\"overflow:hidden\"><table><tr><th style=\"border-left:0\">åtgärd</th><th>Oljetryck</th><th>Drifttimmar</th><th>Sign</th></tr><tr><td style=\"border-left:0;height:34px\"></td><td></td><td></td><td></td></tr><tr><td style=\"border-left:0;height:34px\"></td><td></td><td></td><td></td></tr></table></div></div></div>"
   },
   {
-   "id": "d21",
-   "kod": "21",
+   "id": "d22",
+   "kod": "22",
    "titel": "Vanten",
    "text": "Hittad under snön",
    "html": "<div class=\"sheet type\"><div class=\"hd\"><b>BESLAG: ARBETSVANTE</b></div><svg viewBox=\"0 0 300 230\" style=\"width:100%;display:block;background:#2f2f31;margin-bottom:14px\"><g transform=\"translate(300 0) scale(-1 1)\"><g stroke=\"#3b2a18\" stroke-width=\"3\" stroke-linejoin=\"round\"><path d=\"M96 214V120Q92 104 104 104L106 104V100Q108 88 118 90V104L122 104V40Q124 26 136 28Q148 28 148 42V102L152 102V30Q154 16 166 18Q178 18 178 32V104L186 108Q196 78 212 82Q224 88 218 104L198 158V214Z\" fill=\"#b07a3c\"/><path d=\"M96 190H198V214H96Z\" fill=\"#6b4a2a\"/></g><g stroke=\"#f0e2c0\" stroke-width=\"2.500\" stroke-dasharray=\"5 4\" fill=\"none\"><path d=\"M98 112H108M108 98H120\"/><path d=\"M100 184H194\"/></g><path d=\"M110 134H184\" stroke=\"#8a5c2a\" stroke-width=\"3\"/></g><g fill=\"#f3cf2e\"><rect x=\"236\" y=\"180\" width=\"44\" height=\"34\"/></g><text x=\"258\" y=\"206\" text-anchor=\"middle\" font-family=\"Source Sans 3\" font-weight=\"700\" font-size=\"24\">7</text></svg><p>Vänster hand, handflatan uppåt. Storlek 10, skinn. Inget namn.</p><p>Lillfingret och ringfingret är avklippta och hopsydda med grov tråd. Sömmen är gammal och sliten.</p><p>Vanten låg <b>under</b> nysnön, alldeles intill dörren. Alla i personalen tillfrågades. Ingen sade sig äga den.</p></div>"
   },
   {
-   "id": "d22",
-   "kod": "22",
+   "id": "d23",
+   "kod": "23",
    "titel": "Agnetas sms",
    "text": "Ur hennes mobil",
    "html": "<div class=\"sheet bord\"><div class=\"mob\"><div><h2>Johan</h2><div style=\"display:flex;justify-content:flex-start;margin:5px 0\"><div style=\"max-width:84%;background:#f4f4f4;border-radius:12px;padding:7px 12px\"><small>9 feb 18.02</small><br>Mamma, kan vi inte prata om lånet i alla fall?</div></div><div style=\"display:flex;justify-content:flex-end;margin:5px 0\"><div style=\"max-width:84%;background:#d6e6d2;border-radius:12px;padding:7px 12px\"><small>9 feb 18.40</small><br>nej. inte en krona till. vi pratar i stugan. /a</div></div><h2>Evert</h2><div style=\"display:flex;justify-content:flex-start;margin:5px 0\"><div style=\"max-width:84%;background:#f4f4f4;border-radius:12px;padding:7px 12px\"><small>10 feb 21.15</small><br>Breven är mina.</div></div><div style=\"display:flex;justify-content:flex-end;margin:5px 0\"><div style=\"max-width:84%;background:#d6e6d2;border-radius:12px;padding:7px 12px\"><small>10 feb 21.32</small><br>jag vet. stina ska få upprättelse, jag lovar. /a</div></div><h2>Helena</h2><div style=\"display:flex;justify-content:flex-end;margin:5px 0\"><div style=\"max-width:84%;background:#d6e6d2;border-radius:12px;padding:7px 12px\"><small>10 feb 22.10</small><br>h. kapitel 9 är nästan klart. du får det måndag. /a</div></div><div style=\"display:flex;justify-content:flex-end;margin:5px 0\"><div style=\"max-width:84%;background:#d6e6d2;border-radius:12px;padding:7px 12px\"><small>11 feb 16.05</small><br>h. det blir ett annat förlag. inget personligt. /a</div></div><div style=\"display:flex;justify-content:flex-end;margin:5px 0\"><div style=\"max-width:84%;background:#d6e6d2;border-radius:12px;padding:7px 12px\"><small>11 feb 23.38</small><br>Hej Helena! Nu är jag trött och går och lägger mig. Vi ses vid frukosten. Hälsningar Agneta</div></div></div></div></div>"
   },
   {
-   "id": "d23",
-   "kod": "23",
+   "id": "d24",
+   "kod": "24",
    "titel": "Agnetas anteckningsbok",
    "text": "Sista sidorna",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/anteckningsbok-t.webp);--b:url(bilder/sista-baten/anteckningsbok-b.webp);--m:url(bilder/sista-baten/anteckningsbok-m.webp);padding:40px 11% 54px 16px;\"><div class=\"hand\">2 feb. N finns inte i något register efter 2009. Samma år dog hans mamma. Folk försvinner inte. De byter namn.<br><br>9 feb. Datorns nya lösenord: det de kallade sig i radion.<br><br>10 feb. Framme. Radiologgen ligger i värdefacket. Koden är höjden på toppen de aldrig nådde.<br><br>10 feb, kväll. Evert är arg. Jag förstår honom.<br><br>11 feb. Någon har varit i mitt rum. Mappen med breven är borta.<br><br>11 feb, middag. Nu är jag säker.</div></div></div>"
   },
   {
-   "id": "d24",
-   "kod": "24",
+   "id": "d25",
+   "kod": "25",
    "titel": "Tidningen 1998",
    "text": "Lavinen på Vargfjället",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/tidning1997-t.webp);--b:url(bilder/sista-baten/tidning1997-b.webp);--m:url(bilder/sista-baten/tidning1997-m.webp);padding:34px 30px 40px;\"><div class=\"tid\"><div style=\"font:400 28px Anton;text-align:center\">FJÄLLPOSTEN</div><div style=\"border:solid #222;border-width:1px 0;text-align:center;font-size:13px;margin:4px 0 10px\">Måndag 16 mars 1998</div><div style=\"font:700 25px/1.12 Gelasio;margin-bottom:10px\">Tre döda i lavin på Vargfjället</div><p>Tre unga skidåkare omkom i lördags när en lavin svepte ner från Norra toppen.</p><p>De döda är assisterande ledaren Stina Morell, 24, Per Lundmark, 26, och Anna Rosén, 23.</p><p>Två personer överlevde: gruppledaren Klas Nyström, 31, och deltagaren Tobias Ek, 29. Ek har svåra minnesluckor.</p><p>Nyström grävdes fram efter fyra timmar. Läkarna tvingades amputera två av hans fingrar på vänster hand.</p><p>”Jag försökte stoppa dem”, säger han från sjukhuset.</p></div></div></div>"
   },
   {
-   "id": "d25",
-   "kod": "25",
+   "id": "d26",
+   "kod": "26",
    "titel": "Rapporten 1998",
    "text": "Den officiella utredningen",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/formular-t.webp);--b:url(bilder/sista-baten/formular-b.webp);--m:url(bilder/sista-baten/formular-m.webp);padding:19% 12% 40px;\"><b style=\"font-size:19px\">Utredning, lavinolyckan 14 mars 1998</b><p>Utredare: Marcus Lidén</p><p>Gruppen lämnade Ripstugan 08.10 med Norra toppen som mål. De nådde aldrig dit. I radion använde de anropssignalen <b>Ripa 4</b>.</p><p>Enligt gruppledaren Klas Nyström ville han vända på grund av lavinrisken. Assisterande ledaren Stina Morell ska ha övertalat gruppen att fortsätta.</p><p>Radiologgen från dagen har inte återfunnits. Ek kan inte bekräfta eller förneka uppgifterna.</p><p><b>Slutsats:</b> Olyckan orsakades av Morells beslut.</p><p>Ek flyttade till Kanada hösten 1998. Nyström har slutat som fjälledare.</p></div></div>"
   },
   {
-   "id": "d26",
-   "kod": "26",
+   "id": "d27",
+   "kod": "27",
    "titel": "Två gamla papper",
    "text": "Ur Agnetas väska",
    "html": "<div class=\"sheet bord\"><div class=\"pp\" style=\"--t:url(bilder/sista-baten/gammalt-t.webp);--b:url(bilder/sista-baten/gammalt-b.webp);--m:url(bilder/sista-baten/gammalt-m.webp);padding:52px 30px 46px;\"><div style=\"text-align:center;font-family:Gelasio,serif\"><div style=\"font-size:15px\">Svenska Fjälledarskolan</div><div style=\"font:700 25px Bitter,serif;margin:6px 0\">DIPLOM</div><p>Härmed intygas att</p><p style=\"font-size:21px\"><b>Klas Nyström</b><br><span style=\"font-size:15px\">född 23 november 1966</span></p><p>har avlagt examen som fjälledare.</p><p>Åre, 3 juni 1994</p></div></div><div class=\"pp\" style=\"--t:url(bilder/sista-baten/tidning2019-t.webp);--b:url(bilder/sista-baten/tidning2019-b.webp);--m:url(bilder/sista-baten/tidning2019-m.webp);padding:26px 24px 32px;\"><div style=\"text-align:center;font-family:Gelasio,serif\"><div style=\"font-size:24px\">✝</div><p>Vår kära</p><p style=\"font-size:21px\"><b>Greta Nyström</b><br><span style=\"font-size:15px\">född Fors</span></p><p>* 3 maj 1931<br>† 12 januari 2009</p><p>KLAS<br>Släkt och vänner</p></div></div></div>"
@@ -215,38 +222,39 @@
   [
    "Stationen",
    [
+    "d12",
     "d11",
-    "d12"
+    "d13"
    ]
   ],
   [
    "Tekniska loggar",
    [
-    "d13",
     "d14",
     "d15",
     "d16",
     "d17",
-    "d18"
+    "d18",
+    "d19"
    ],
    "Dödsfallet på Ripstugan"
   ],
   [
    "Beslag",
    [
-    "d19",
     "d20",
     "d21",
     "d22",
-    "d23"
+    "d23",
+    "d24"
    ]
   ],
   [
    "Lavinen 1998",
    [
-    "d24",
     "d25",
-    "d26"
+    "d26",
+    "d27"
    ]
   ]
  ],
@@ -263,9 +271,9 @@
    "text": "Den kräver ett lösenord. Mellanslag och små eller stora bokstäver spelar ingen roll.",
    "falt": "Lösenord",
    "siffror": false,
-   "salt": "M+PpydugoB3ICCYrldXmig==",
-   "iv": "5PMQpj1OmN1mmLVE",
-   "data": "KVB7C8qm5xpG+BfCvIrbVmjxTT/zY3wtpwls5gxMYVOCwGHY3Barh8UPX7Tg5Av82Bv7JpS4zEERgF4YftpMzpgvw1jKrkh2T3cCBr6UTC7woBeXHU+uAqig+myz96r2uf7JqM9MkfKhfORnYoye2NCaFKqPchBHeFpjprxI/JnzPfprSh3OOixbiKmY8NhCD3CvYzjRvqY5/3/O+l7hHKpIJE1lGtx8InX2VldlBYgNycOMWTCb9UDgUl9fYGJXVpPVUY0GbmQlJ/O8de9+sKLbBrWhIBSydN88LyofHG9LQYLYmJsAEWvZt+BJz4aTmWu8ifK/PpJvm2k2T9dhBZHrLizuWNfQ3vID02DWgnk2CtdDF0j3/Yv3Ex4uQVBkwmYHEbswa/FyKyYQ3SENR2W5q8GTvilw8GsfIBKN9/3QnV3niKJTwru2pOSw2ZNqXpohtSscd3AEMQeGvBONW4yCtDyATqK8ivjJnGRD7TjwgL7k3dO5+NFIIYTpZXDw9CECqs2GJVtI/0tzo049sQUjnbRsKftpWK2hPHLlrKeqfZTo2zBmYL4C6JZmZRcgAO+kis0pwX6XtVZur0fuoMu+tlEtYmNIHAxTWY3+KdD3nJs8zw6I3kqu4fH+hlWV42OnNq62VWntVWJPwa9PAfE4NofzB7F0tCZjBOoRbUjAKZkq1ItOVs+9lyca7FaDmB0VRBw4DzhC75n7SZH0gq5YzrIBJus="
+   "salt": "netGcJoO+WOvQq/ft0cRCQ==",
+   "iv": "WxskfnMRguxAVEZu",
+   "data": "JZbsp4g9iPhaW6VcVx8pSJNzHq1CcHfIHbOIS30VAzXBv+vI+0DJySEtz/MOVTKKKeaFbcBQei7qSgg9BGDx1wl28HGU+M+eudVEBC1vSf/rkw1nBkNqlu2ggIoEmhBn/MKrVmXkeB9ZzN/K+kApV7v5vyk0rWKsLpFkKf284sPDPmssVv8q80FXH1C8PJJvZ1U6QDbI2x4I5YZoF7C5mbf12Z6IJp6+DO8/VqrJK7YZM/8U1/pNPCSp5uAGx7ZD3QJ+JdtA85U7h8lWr02zgSvAU1zVKRG4zH5ibY0qiJAxqCcg/TFNlCKaL2ZupiW3L/pzTx24o8MyKmgszGUTwBIs3X5QXskOdaUxLeQGoq74tNifIj97iQXIfNF1jx1Of4vdcsekF7aY0l/KNwS0t7QytXxhz73KGmlU+dwQVsbxjovppwwpau+hmEEGDNVev+MB+ZjYBBEC1bK/BWDcxLsysdofbYRHB8SlVLq7dx469rgIY8qGoCAHS+werGGwZgbEJGevOfMGDdIBW7TyVq3SrrpeGBl5EbyCJCSBaFYEb2zjSltrP9/Mry6pOM2whdRuOdZunswuGmdyLQFXNNgD+PQg/tjQOR9oiHCRh7FT+/81kgN3Y8fOtm0GcbfmX36mXogxpHoi0Ymh78Y3cvU8xtzoy/vSVRSa5/YHwgRZj9B1PqHH0/TO/6ui5ENogValNSQ7AqFZpXS9+WBnvUq566BsePU="
   },
   {
    "id": "vardefacket",
@@ -275,9 +283,9 @@
    "text": "Kodlåset har fyra siffror.",
    "falt": "Kod",
    "siffror": true,
-   "salt": "pl7lMrmMTOkEMbiwj/Eyrg==",
-   "iv": "qppJOT/kk0FGU2y2",
-   "data": "WvBdP7e0DUzRB6wTZsG50Le/CAi2UkEs6iw37r2DspvGNkgzXSgt+uDdn0U7EBh6M3d9To9WIMZsQ6cMW8Hxmf8ID72BNyMc249KLkkZG9AuySzgPsoeXHrPyo5AWpzl5cmfFMCf0U8Pb1SDjwtVKzH1d4TTRuURtMZRtKMnXoa9B6Aa/JaZ1IyrQm6q1CjsRHB4fxsnhAS9uMqTO7fnmgzVcGlqzyRTNxg86oJFnS0lyFHytzhEFsnYh+ZIHsTJZLy8bmmtAWzZWWxfE/ApQvBY+N+kdGTmstM159bkkdErxqiJe42vQzJQigRg3h1zK22cR6S4V7ch1SBx4tVItb4dPQ72YRBgEgdiOcM++axy7f5Vqf7oy1UJoSmlD4VdYrsydzpq4I4hW9KjquCB6Sl5JA7z8kOt6IfQqbrYJA3aNXq1ZeENHU+bryvbeLnWfbWnVkDqj9K6PjU5zFcz2ONA9GSC22Vktt/8g18SUkTfAFEygJU5KJHZrjk8CAkvUpyV+alWm/MUhFGcWNOaRGf57m0IXZnr6Xsz1eb5Sg0OBLgfqWSPylGKC19iY98leO+fgzh4/70sEkmPgKXv5HS/ARPyNbndpGZ2hOkrXZ81HpV87x/ITvbcINMqNULsx/9KKnl+vTCezR5Rn/mJ8B1gVLq2bQtDJsfdpVj4hIIftyO3gVOc1OGplSLgDHlyi88iY38p99PvswOE6QwANfhz8R0IYI2pdac8K9wnVqxIbCbqXL3JbHiznp/x/v4x8l1JYvmk3l2VEHC+FCqzigmAF91FbJQA7JHlIZdMC/i4eMFt2UjCWt1MsZeGjN7uWjciq7Mz0P708OX2D4cGZlkG2v0xkocrOi9EUepB8XGPeV0Rw9+av/1fVEI/br0LVbP4Q5X+cu9xlIDkJgHjamSLMuu7TQ7A2BMurq3Sn8th2dFEBpnLiEmz2V6Af4+lVHbuAQLGeraEUZkeWGBcMFwLqB7Vp/ju6PiD3rVhCWrsLi+2gc8u8mqupj84IKBgYNq8PPDwGZTQqX+wVdkxFsqVw8AlzLMRK7PI15KwBxI95qLyQJodYhSFMksPz49+cBbJLEc1Z7Oo0iFZLKssrG+l4R8VWuuUNScQRrcQbqxsSnTjsAQeAe5mdVmeubc21T/69bjMOiLAaUsCFZF3tL22F3STswJgE+y7jFooIV6r/cNom0gZjKMloV3nh0V0KVoI4Un1aU03cU2uXy8lvsyKBSQBsZpK2sJqcKs7H7oxyzw4RRg9V3uQUoj0v0V+uqu3A0lTyg=="
+   "salt": "SNKthKZwHMSaAuzhhipv9A==",
+   "iv": "fhwtIXLOyApvk2Jw",
+   "data": "rGITjwSbu4keyB+zJWdH/4smpYbOuMyyjsoIGB3lypEp34+bevPwC1J1l2HEzNJlMHnGt4qRTRrcBgCvA9IsYFd8owPfTx5EFf5eJTj3udYoeIYbQiqDu/YgEi82YrWl85JUlroSrStP4P16x463hoYkrFY/noNDSDIbhaQZXlnOe8HSResOim1J37AT2u4AsQRJ5LuRayedOk3ctZqMADwbKImSUJwM6t4ScwQvSW/Q3D/1CDtf17Tnq/hpKfQo3oio6hNawd2axm6dsNnJhSfEYv4lpZ5Eti+z8rWdaFYRGPtlZfQAs5/xSGYz6wVfLa2fU2rwSz13A4a+QvyiCxSfijKQsgnwrdJUABDMhHfDbtgEZ+SHfdwKNIceDBXnlnX+Am0lWAlsBRIyQFfZehwBSBoaM5cenCS1i/tXhVw+opcflbDp8MVPW55qALyNWriX5rLyLnOLv2+zk5yp288eqfU1raUa0+3UiBWqKYtORKjTFEAwmJcXEbre5ITAHhYlagi4/JwNZG4PoEyXU0ckMHRD6UkMoT37OQxtJjkPwJGKSqncy0T7uNUe4ilzggBNTQgJQrc2m3c2C38DtKyrHkVbr+Tu2IHd3urIhx8sQ41NrS//7iOGpCo4x18RNBecfSLLuZ5lw5iVXujudytRwnzVNjB8Z70sdJuF2oyqf0cEsohSbUVuWQHXcwazNahMpSGpWt79rntC+UM2mSL2JJFbuUB1Upr//C8mHc5VwleXPACkdIigW52s+WipFPc30rZq7aexYi4HWBQRTDTAV0qP/GTmUJ3SdFW2Ja2JekZk0tohrqf8J94wjmxTyzK5ZDv5BuRInSRQgmhntcJurzJLJVfEHAQVtPtyROr+rk0GydO1wjS4H9AhRXaR9MbRq3APqyeWt2rYUVLPt5vt7H/oofDk0yi6t6+yYQaKhxxnVvDBUMkyHISvLVmDspD3/Mp9pv6xkzPOuc5MvEKCW2ryRPj4qjw1GCjVkVCKGiFvdOaAvnUFe/VWlYbMvrnxzTfTWxlKpX3JdFzENaqFt5WiSTVK4RNdKW4XFyowQ67bmrnDPRUyX5M3m0X5eq3nCKa+HeJK98R5F855wgk3XkbKXyfBc7qxubEbO7CuxnD+H+fEVIUksyjvjjVGrI7KiuhZacym4bxjtTtfseU04QhB29yXhR+Iyyzw41SE7ooGMo4hoIXhjqT8q6ZhyvE+f4uw/pTGmdtjQatgt2sDjjsiPs/mnuclP4twLYrcpVpgNFiu+z5/JO/2WrlhLi95jtgsYA=="
   }
  ],
  "svarText": "Skriv först ner vilka bevis ni har på papper. När ni lämnar in visas facit.",
