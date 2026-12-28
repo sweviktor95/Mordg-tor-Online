@@ -85,7 +85,7 @@ async function lock(l){
   $('bf').onsubmit=async e=>{e.preventDefault();const v=$('ord').value;$('fel').textContent='Provar …';if(await unlock(v,l)){st.ord={...st.ord,[l.id]:v};save();await lock(l);scrollTo(0,0)}else $('fel').textContent='Det var inte rätt. Försök igen.'}}
 const AR={'sista-bullen':['26-1114','Enheten för grova brott'],'tredje-perioden':['26-1106','Enheten för grova brott'],'sista-baten':['19-0818','Enheten för kalla fall, Norrskata'],'stormnatten':['23-0212','Enheten för kalla fall']};
 function huvud(d){const h=$('body').querySelector('.hd'),a=AR[location.hash.slice(1).split('/')[0]];if(!h||!a)return;const t=h.querySelector('b').textContent;
-    h.className='bhd';h.innerHTML=`<img src="bilder/emblem.png" alt="Kriminalbyråns sigill" width="52" height="52"><div class="my"><b>Kriminalbyrån</b>${a[1]}</div><div class="nr">Ärende <b>${a[0]}</b><br>Dokument <b>${d.kod}</b></div><div class="ty">${t.startsWith('ENHETEN')?'UPPDRAG':t}</div>`}
+    h.className='bhd';h.innerHTML=`<img src="bilder/emblem.png" alt="Kriminalbyråns vapen" width="52" height="52"><div class="my"><b>Kriminalbyrån</b>${a[1]}</div><div class="nr">Ärende <b>${a[0]}</b><br>Dokument <b>${d.kod}</b></div><div class="ty">${t.startsWith('ENHETEN')?'UPPDRAG':t}</div>`}
 function hints(){const H=secret().hints;
   $('body').innerHTML='<div class="panel"><h2>Ledtrådar</h2><p>Kör ni fast? Ta en ledtråd i taget.</p><div id="hl"></div><button class="btn" id="hb"></button></div>';
   const draw=()=>{$('hl').innerHTML=H.slice(0,st.h).map(([a,b],i)=>`<section><b>${i+1}. ${a}</b><p>${b}</p></section>`).join('');$('hb').hidden=st.h>=H.length;$('hb').textContent=`Visa ledtråd ${st.h+1} av ${H.length}`};
